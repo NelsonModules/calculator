@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>implicit multiplication</keyword>
+  <title>Implicit multiplication</title>
+  <short_description>Multiply adjacent numbers, variables, functions, vectors, and groups.</short_description>
+  <syntax>
+    <syntax_item>number variable</syntax_item>
+    <syntax_item>number(expression)</syntax_item>
+    <syntax_item>(expression)number</syntax_item>
+    <syntax_item>[vector]variable</syntax_item>
+  </syntax>
+  <description>
+    <p>A multiplication sign can be omitted when the adjacent terms are
+    unambiguous. Whitespace is optional outside vectors and matrices. A
+    multi-letter name remains one variable, a name followed by parentheses
+    remains a function call, and a name followed by brackets remains an index.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate expressions with implied multiplication.</example_item_description>
+      <example_item_data><![CDATA[2pi
+4 sin(pi/2)
+5(1+2)
+(1+2)5
+[1,2]a
+2(a)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

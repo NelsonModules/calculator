@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Symbolic</keyword>
+  <title>calculator.Symbolic</title>
+  <short_description>Evaluate calculator-style symbolic operations.</short_description>
+  <syntax>
+    <syntax_item>result = calculator.Symbolic(operation, expression)</syntax_item>
+    <syntax_item>result = calculator.Symbolic(operation, expression, variable)</syntax_item>
+    <syntax_item>result = calculator.Symbolic(&quot;nsolve&quot;, equation, variable, guess)</syntax_item>
+    <syntax_item>result = calculator.Symbolic(operation, expression, variable, parameter, secondary)</syntax_item>
+    <syntax_item>result = expression | substitution_or_constraint</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Symbolic</b> is the shared runtime for getNum, getDenom,
+    comDenom, propFrac, tCollect, tExpand, cFactor, cSolve, cZeros, nSolve,
+    factor, expand, integrate, indexed sum and product, solve, zeros, approx,
+    exact, symbolic left and right extraction, limit,
+    taylor, arcLen, nDeriv, nInt, d, deSolve, fMin and fMax.
+    Home and TI-BASIC rewrite their unquoted symbolic arguments automatically.
+    Operations return expression text. nSolve, nInt, and arcLen return real
+    numeric values when their result is numeric. A limit direction below zero
+    selects the left side, above zero selects the right side, and zero selects
+    both sides. Symbolic evaluation requires the Python bridge and SymPy.</p>
+    <p>The with operator applies temporary substitutions such as <b>x=3 and y=4</b>
+    without modifying workspace variables. With fMin and fMax, inequalities on
+    the optimization variable restrict the real domain. Sign constraints on
+    symbolic parameters supply assumptions for the global-extremum search.</p>
+    <p><b>d(expression, variable, order)</b> accepts integer orders. Zero leaves
+    the expression unchanged and a negative order performs repeated symbolic
+    integration. Lists and matrices are processed element by element. A stored
+    variable value or a with substitution is applied after differentiation.</p>
+    <p><b>deSolve(equation, independent, dependent)</b> accepts first- and
+    second-order equations written with prime marks. Conditions joined by
+    <b>and</b> define initial values or two-point boundary values. General
+    solutions use constants named <b>@1</b>, <b>@2</b>, and so on.</p>
+    <p><b>factor</b> and <b>expand</b> transform exact scalar, list, or matrix
+    expressions. <b>integrate</b> supports indefinite integrals, an additive
+    lower-value constant, or two definite bounds. Four-argument <b>sum</b> and
+    <b>product</b> evaluate indexed finite or symbolic ranges.</p>
+    <p><b>solve</b> works over the real domain with equations, inequalities,
+    conjunctions, equation lists, variable lists and optional constraints.
+    Periodic solutions use integer parameters such as <b>@n1</b>.
+    <b>zeros</b> returns only the corresponding real values.</p>
+    <p><b>approx</b> forces decimal evaluation, while <b>exact</b> replaces
+    decimal coefficients by rational values using an optional tolerance.
+    A one-argument <b>left</b> or <b>right</b> call extracts the corresponding
+    side of an equation or inequality.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Extract a numerator and find a complex factorization.</example_item_description>
+      <example_item_data><![CDATA[getNum(1/x+1/y)
+cFactor(x^2+4/9)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Transform, integrate, and aggregate exact expressions.</example_item_description>
+      <example_item_data><![CDATA[factor(x^2-3,x)
+expand((x+y+1)^2)
+integrate(x^2,x,0,2)
+sum(k^2,k,1,n)
+product(k^2,k,1,n)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Solve real equations, inequalities, and systems.</example_item_description>
+      <example_item_data><![CDATA[solve(x^2-x-2=0,x)
+solve(sin(x)=0,x)
+solve(x^2=4,x)|x>0
+solve({x+y=3,x-y=1},{x,y})
+zeros(x^2-x-2,x)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Differentiate and solve differential equations.</example_item_description>
+      <example_item_data><![CDATA[d(3x^3-x+7,x)
+d(x^2,x,-1)
+d(x^3,x)|x=5
+deSolve(y'=y and y(0)=2,x,y)
+deSolve(y''+y=0 and y(0)=0 and y'(0)=1,x,y)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Evaluate direct calculus operations.</example_item_description>
+      <example_item_data><![CDATA[limit(sin(x)/x,x,0)
+taylor(sin(x),x,6)
+arcLen(cos(x),x,0,pi)
+nDeriv(x^3,x,.01)
+nInt(exp(-x^2),x,-1,1)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Find global extrema and asymptotic candidates.</example_item_description>
+      <example_item_data><![CDATA[fMin((x-3)^2,x)
+fMax(-(x-2)^2+5,x)
+fMax(x^3,x)
+fMax(sin(x),x)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Constrain extrema and substitute temporary values.</example_item_description>
+      <example_item_data><![CDATA[fMax(.5*x^3-x-2,x)|x<=1
+fMin(a*x^2,x)|a>0 and x>1
+x^2+y|x=3 and y=4
+sqrt(x^2)|x>0]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

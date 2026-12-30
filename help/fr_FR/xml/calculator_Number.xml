@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Number</keyword>
+  <title>calculator.Number</title>
+  <short_description>Evalue les operations TI-BASIC numeriques et aleatoires.</short_description>
+  <syntax>
+    <syntax_item>resultat = calculator.Number(operation, ...)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Number</b> fournit le runtime de programme pour int(), iPart(),
+    fPart(), intDiv(), remain(), round(), nCr(), nPr(), rand(), randNorm() et
+    randPoly(). Il applique les regles signees de quotient et reste, l'arrondi
+    par defaut a douze chiffres significatifs, l'expansion scalaire des
+    operations de comptage et les generations aleatoires bornees.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Calculer un quotient et un reste signes.</example_item_description>
+      <example_item_data><![CDATA[q = calculator.Number("intdiv", -7, 2)
+r = calculator.Number("remain", -7, 3)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

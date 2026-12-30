@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.BaseLiteral</keyword>
+  <title>calculator.BaseLiteral</title>
+  <short_description>Decode un litteral binaire ou hexadecimal signe sur 32 bits.</short_description>
+  <syntax>
+    <syntax_item>valeur = calculator.BaseLiteral(base, chiffres)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.BaseLiteral</b> decode jusqu'a 32 chiffres binaires ou huit
+    chiffres hexadecimaux. Les valeurs dont le bit de poids fort vaut un sont
+    renvoyees comme entiers negatifs signes sur 32 bits. Home et TI-BASIC
+    appellent automatiquement cette fonction pour les saisies prefixees par
+    <b>0b</b> ou <b>0h</b>.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Decoder les deux formes de litteraux.</example_item_description>
+      <example_item_data><![CDATA[calculator.BaseLiteral('bin', '1010')
+calculator.BaseLiteral('hex', 'FFFFFFFF')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

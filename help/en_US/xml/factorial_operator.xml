@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>factorial operator</keyword>
+  <title>Factorial operator</title>
+  <short_description>Compute postfix factorials.</short_description>
+  <syntax>
+    <syntax_item>expression!</syntax_item>
+    <syntax_item>list!</syntax_item>
+    <syntax_item>matrix!</syntax_item>
+  </syntax>
+  <description>
+    <p>The postfix factorial operator accepts nonnegative integer expressions.
+    Lists and matrices are evaluated element by element. EXACT mode preserves
+    symbolic factorials and arbitrary-size integer results. Negative and
+    noninteger numeric inputs are rejected.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate scalar and array factorials.</example_item_description>
+      <example_item_data><![CDATA[5!
+{5,4,3}!
+[1,2;3,4]!
+100!]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Sequence</keyword>
+  <title>calculator.Sequence</title>
+  <short_description>Evaluate a finite calculator-style sequence.</short_description>
+  <syntax>
+    <syntax_item>values = calculator.Sequence(expression, variable, first, last)</syntax_item>
+    <syntax_item>values = calculator.Sequence(expression, variable, first, last, step)</syntax_item>
+    <syntax_item>values = seq(expression, variable, first, last)</syntax_item>
+    <syntax_item>values = seq(expression, variable, first, last, step)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Sequence</b> evaluates an expression at each integer index in
+    the inclusive range. The default step is one. Positive and negative
+    integer steps are accepted; zero is rejected. Numeric values are returned
+    as a row vector, while exact symbolic values use calculator list text.</p>
+    <p>Home and TI-BASIC rewrite <b>seq</b> automatically. The index variable
+    is local to the sequence and does not modify a variable with the same name
+    in the workspace.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Generate ascending, descending, and symbolic sequences.</example_item_description>
+      <example_item_data><![CDATA[seq(n^2,n,1,6)
+seq(n,n,5,1,-2)
+seq(a*n,n,1,3)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

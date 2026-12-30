@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>SendCalc</keyword>
+  <title>SendCalc</title>
+  <short_description>Place une valeur sur le port Link local de la calculatrice.</short_description>
+  <syntax>
+    <syntax_item>SendCalc(valeur)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>SendCalc</b> serialise une valeur prise en charge sur le port Link
+    local. Un appel ulterieur a <b>GetCalc</b> consomme cette valeur. Les valeurs
+    numeriques, logiques, texte, cellules, structures et fonctions sont gerees.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Envoyer un vecteur numerique.</example_item_description>
+      <example_item_data><![CDATA[SendCalc([1 2 3])]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

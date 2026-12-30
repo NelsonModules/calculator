@@ -1,0 +1,75 @@
+%=============================================================================
+function state = ti92DefaultState()
+  state = struct();
+  state.angleMode = 'RAD';
+  state.resultMode = 'AUTO';
+  state.numberFormat = 'Normal';
+  state.displayFormat = 'Float';
+  state.complexFormat = 'Rectangular';
+  state.vectorFormat = 'Rectangular';
+  state.graphMode = 'Function';
+  state.graphMode2 = 'Function';
+  state.numberOfGraphs = 1;
+  state.prettyPrint = true;
+  state.baseMode = 'Dec';
+  state.unitSystem = 'SI';
+  state.unitDefaults = ti92DefaultUnitSettings('SI');
+  state.customMenuEnabled = false;
+  state.customMenuDefinitions = ti92DefaultCustomMenu();
+  state.displayDigits = 12;
+  state.displayContrast = 6;
+  state.secondMode = false;
+  state.diamondMode = false;
+  state.appOpen = false;
+  state.lcdMode = 'home';
+  state.splitMode = 'FULL';
+  state.splitRatio = '1:1';
+  state.splitApp1 = 'Home';
+  state.splitApp2 = 'Y= / Graph';
+  state.splitActivePane = 1;
+  state.twoGraphActive = 1;
+  state.graphPictureImage = [];
+  state.graphPictureCycling = false;
+  state.graphPictureCycleStop = false;
+  state.graphZoomPrevious = [];
+  state.graphZoomStored = [];
+  state.graphSampleData = [];
+  state.graphEnvironment = ti92DefaultGraphEnvironment();
+  state.splitOpen = false;
+  state.splitPageLayouts = struct('Page', {}, 'Children', {}, ...
+  'Positions', {}, 'AutoResizeChildren', {});
+  state.lastAnswer = [];
+  state.answerHistory = {};
+  state.tableData = [];
+  state.tableGraphMode = 'Function';
+  state.tableGraphLink = false;
+  state.listResult = [];
+  state.vectorResult = [];
+  state.polynomialResult = [];
+  state.conicResult = [];
+  state.sequenceResult = [];
+  state.transformResult = [];
+  state.odeAnalysisResult = [];
+  state.matrixResult = [];
+  state.calculusResult = [];
+  state.solverResult = [];
+  state.graphDrawObjects = struct('type', {}, 'primary', {}, ...
+  'secondary', {}, 'color', {}, 'style', {}, 'mode', {});
+  state.statPlots = ti92DefaultStatPlots();
+  state.lastStatisticsText = '';
+  state.lastStatisticsResult = [];
+  state.lastStatisticsValid = false;
+  state.geometryObjects = struct('type', {}, 'a', {}, 'b', {}, 'parameter', {});
+  state.varLinkEntries = struct('name', {}, 'folder', {}, 'locked', {}, 'archived', {});
+  state.varLinkFolders = {'main'};
+  state.currentFolder = 'main';
+  state.variableViewNames = {};
+  state.linkViewNames = {};
+  state.financeSchedule = [];
+  state.cashFlowSchedule = [];
+  state.history = {'Ready. ENTER evaluates. F1-F8 select modes or custom items.'};
+  state.entryHistory = {};
+  state.entryIndex = 1;
+  state.controls = struct();
+end
+%=============================================================================

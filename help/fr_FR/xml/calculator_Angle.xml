@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Angle</keyword>
+  <title>calculator.Angle</title>
+  <short_description>Evalue les conversions polaires et rectangulaires.</short_description>
+  <syntax>
+    <syntax_item>resultat = calculator.Angle(operation, premier, second)</syntax_item>
+    <syntax_item>resultat = calculator.Angle(operation, premier, second, modeAngle)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Angle</b> est le runtime utilise par Home et TI-BASIC pour
+    P4Rx(), P4Ry(), R4Pr() et R4Pq(). P4Rx et P4Ry renvoient les coordonnees
+    rectangulaires x et y d'un rayon et d'un angle polaires. R4Pr et R4Pq
+    renvoient le rayon et l'angle polaires de coordonnees rectangulaires x et y.
+    Le mode angulaire est RAD par defaut et peut etre DEG ou GRAD. Les valeurs
+    numeriques acceptent des tableaux de meme taille et l'expansion scalaire.
+    Les valeurs symboliques produisent des expressions exactes.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Convertir des coordonnees polaires en mode degre.</example_item_description>
+      <example_item_data><![CDATA[x = calculator.Angle("p4rx", 4, 60, "DEG")
+y = calculator.Angle("p4ry", 4, 60, "DEG")]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Convertir des coordonnees rectangulaires.</example_item_description>
+      <example_item_data><![CDATA[r = calculator.Angle("r4pr", 3, 4)
+q = calculator.Angle("r4pq", 0, 1, "DEG")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

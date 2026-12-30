@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Popup</keyword>
+  <title>calculator.Popup</title>
+  <short_description>Select one item for a TI-BASIC program.</short_description>
+  <syntax>
+    <syntax_item>index = calculator.Popup(items, name)</syntax_item>
+    <syntax_item>index = calculator.Popup(items, name, title)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Popup</b> displays a native single-selection list for a visible
+    calculator. Hidden runs retain a valid named selection or select the first
+    item. PopUp and Dialog DropDown statements use this function.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Select from two modes.</example_item_description>
+      <example_item_data><![CDATA[mode = 2;
+mode = calculator.Popup({'Auto', 'Exact'}, 'mode', 'Mode')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

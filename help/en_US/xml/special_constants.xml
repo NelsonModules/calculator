@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>special_constants</keyword>
+  <title>Special constants</title>
+  <short_description>Use natural exponential, infinity, and undefined values.</short_description>
+  <syntax>
+    <syntax_item>true</syntax_item>
+    <syntax_item>false</syntax_item>
+    <syntax_item>e</syntax_item>
+    <syntax_item>i</syntax_item>
+    <syntax_item>infinity</syntax_item>
+    <syntax_item>undef</syntax_item>
+    <syntax_item>@n1 ... @n255</syntax_item>
+  </syntax>
+  <description>
+    <p><b>true</b> and <b>false</b> are Boolean constants. <b>e</b> is the
+    natural exponential constant, and <b>i</b> is the imaginary unit.
+    <b>infinity</b> represents positive infinity, and <b>undef</b> represents
+    an undefined numeric value.
+    The infinity symbol can also be entered from the calculator interface.
+    In exact calculations, <b>@n1</b> through <b>@n255</b> represent arbitrary
+    and independently numbered integers.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate expressions with constants.</example_item_description>
+      <example_item_data><![CDATA[true and false
+2e
+i^2
+1/infinity
+undef + 1
+sin(pi*@n1)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

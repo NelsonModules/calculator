@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>complex_functions</keyword>
+  <title>Complex functions</title>
+  <short_description>Inspect and transform complex values.</short_description>
+  <syntax>
+    <syntax_item>real(expression)</syntax_item>
+    <syntax_item>imag(expression)</syntax_item>
+    <syntax_item>conj(expression)</syntax_item>
+    <syntax_item>angle(expression)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>real</b> and <b>imag</b> return the two components of a complex
+    value. <b>conj</b> changes the sign of its imaginary component.
+    <b>angle</b> returns its phase in the selected angle mode. Exact mode
+    preserves symbolic expressions and known exact angles.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Inspect complex values.</example_item_description>
+      <example_item_data><![CDATA[real(3+4i)
+imag(3+4i)
+conj(3+4i)
+angle(1+i)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

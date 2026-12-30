@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>logarithmes</keyword>
+  <title>Logarithmes</title>
+  <short_description>Utilise les logarithmes naturel et decimal dans les expressions.</short_description>
+  <syntax>
+    <syntax_item>ln(expression)</syntax_item>
+    <syntax_item>log(expression)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>ln</b> evalue le logarithme naturel. <b>log</b> evalue le logarithme
+    en base 10. Les deux formes acceptent les nombres, listes et matrices
+    carrees, ainsi que les expressions symboliques exactes.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Comparer les logarithmes naturel et decimal.</example_item_description>
+      <example_item_data><![CDATA[ln(exp(1))
+log(100)
+log([10,100,1000])]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

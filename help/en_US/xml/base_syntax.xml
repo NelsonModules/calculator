@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>number bases</keyword>
+  <title>Number-base syntax</title>
+  <short_description>Enter and display signed 32-bit integers in binary, decimal, or hexadecimal.</short_description>
+  <syntax>
+    <syntax_item>0b binaryDigits</syntax_item>
+    <syntax_item>0h hexadecimalDigits</syntax_item>
+    <syntax_item>integer 4Bin</syntax_item>
+    <syntax_item>integer 4Dec</syntax_item>
+    <syntax_item>integer 4Hex</syntax_item>
+  </syntax>
+  <description>
+    <p>Prefix input with <b>0b</b> for binary or <b>0h</b> for hexadecimal.
+    Prefixes are required independently of the selected Base mode. Bin and Hex
+    modes display integer results in the chosen base; fractional results remain
+    decimal. Integer arithmetic in these modes wraps to a signed 32-bit value.</p>
+    <p>The postfix display operators select a base for one result. Negative Bin
+    and Hex results use their complete 32-bit two's-complement representation.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Mix literals and select an output base.</example_item_description>
+      <example_item_data><![CDATA[0b10+0hF+10
+256 4Bin
+0h1F 4Dec
+0b111100001111 4Hex]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

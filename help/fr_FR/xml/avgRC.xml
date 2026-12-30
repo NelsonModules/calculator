@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>avgRC</keyword>
+  <title>avgRC</title>
+  <short_description>Calculer un taux de variation par difference avant.</short_description>
+  <syntax>
+    <syntax_item>taux = avgRC(expression, variable)</syntax_item>
+    <syntax_item>taux = avgRC(expression, variable, pas)</syntax_item>
+    <syntax_item>taux = avgRC(fonction, point, pas)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>avgRC</b> calcule (f(x+h)-f(x))/h. Dans Home, un graphe ou une
+    expression TI-BASIC, la notation expression et variable est convertie
+    automatiquement en fonction. Un appel direct accepte une fonction anonyme.
+    Le pas par defaut vaut 0.001.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluer le taux de variation en x = 2.</example_item_description>
+      <example_item_data><![CDATA[x = 2
+taux = avgRC(@(x) x.^2-x+2, x, 0.1)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

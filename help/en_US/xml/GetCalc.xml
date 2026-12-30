@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>GetCalc</keyword>
+  <title>GetCalc</title>
+  <short_description>Receive one value from the local calculator link port.</short_description>
+  <syntax>
+    <syntax_item>value = GetCalc()</syntax_item>
+  </syntax>
+  <description>
+    <p><b>GetCalc</b> returns the value waiting on the local link port and then
+    clears the port. It reports an error when no value is waiting.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Send and receive a value.</example_item_description>
+      <example_item_data><![CDATA[SendCalc(42); value = GetCalc()]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

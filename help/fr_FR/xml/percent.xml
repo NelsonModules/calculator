@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>percent</keyword>
+  <title>Operateur pourcentage</title>
+  <short_description>Divise une expression de calculatrice par 100.</short_description>
+  <syntax>
+    <syntax_item>expression%</syntax_item>
+  </syntax>
+  <description>
+    <p>L'operateur pourcentage postfixe divise par 100 la valeur numerique,
+    la variable, l'expression groupee, la liste ou la matrice qui le precede.
+    Il est disponible dans les expressions Home et les programmes TI-BASIC.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluer des pourcentages scalaires et listes.</example_item_description>
+      <example_item_data><![CDATA[13%
+{1,10,100}%
+(20+30)%]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

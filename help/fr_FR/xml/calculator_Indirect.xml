@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Indirect</keyword>
+  <title>calculator.Indirect</title>
+  <short_description>Lit ou ecrit une variable choisie par un nom textuel.</short_description>
+  <syntax>
+    <syntax_item>valeur = calculator.Indirect('get', nom)</syntax_item>
+    <syntax_item>valeur = calculator.Indirect('set', nom, valeur)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Indirect</b> implemente l'operateur d'indirection de la
+    calculatrice. Dans Home ou un programme, <b>#nom</b> utilise le texte
+    contenu dans nom comme nom de variable. Une expression textuelle entre
+    parentheses peut construire ce nom. Les ecritures indirectes respectent
+    les variables verrouillees et archivees.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Stocker puis rappeler une valeur nommee dynamiquement.</example_item_description>
+      <example_item_data><![CDATA[nom = "resultat"
+42 -> #nom
+#nom]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

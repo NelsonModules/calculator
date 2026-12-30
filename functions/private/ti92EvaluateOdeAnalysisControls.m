@@ -1,0 +1,16 @@
+%=============================================================================
+function [ok, text, result, tValues, yValues] = ti92EvaluateOdeAnalysisControls(state)
+  controls = state.controls;
+  [ok, message, result, tValues, yValues] = ti92OdeAnalysisCalculate( ...
+  controls.odeAnalysisExpression.Value, controls.odeAnalysisInitial.Value, ...
+  controls.odeAnalysisFirst.Value, controls.odeAnalysisLast.Value, ...
+  controls.odeAnalysisMethod.Value, controls.odeAnalysisSteps.Value, ...
+  controls.odeAnalysisOperation.Value, controls.odeAnalysisParameter.Value);
+  text = message;
+  if ok
+    valueText = ti92FormatValue(result, state.numberFormat, state.displayDigits, ...
+    state.complexFormat, state.angleMode, state.vectorFormat);
+    text = [char(controls.odeAnalysisOperation.Value), ':', newline(), valueText];
+  end
+end
+%=============================================================================

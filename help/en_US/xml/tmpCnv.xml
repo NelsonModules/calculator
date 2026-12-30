@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>tmpCnv</keyword>
+  <title>tmpCnv</title>
+  <short_description>Convert temperatures and temperature ranges.</short_description>
+  <syntax>
+    <syntax_item>result = tmpCnv(value, fromUnit, toUnit)</syntax_item>
+    <syntax_item>result = tmpCnv(value, fromUnit, toUnit, "range")</syntax_item>
+  </syntax>
+  <description>
+    <p><b>tmpCnv</b> converts real numeric values between Celsius, Fahrenheit,
+    Kelvin, and Rankine. Use the optional range mode for temperature differences,
+    where offsets are not applied. Unit names can be abbreviated and may start
+    with an underscore.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Convert a value and a range.</example_item_description>
+      <example_item_data><![CDATA[boiling = tmpCnv(100, "C", "F")
+range = tmpCnv(100, "C", "F", "range")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.IO</keyword>
+  <title>calculator.IO</title>
+  <short_description>Gere l'affichage Program I/O de TI-BASIC.</short_description>
+  <syntax>
+    <syntax_item>calculator.IO(commande, arguments)</syntax_item>
+    <syntax_item>texte = calculator.IO('render')</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.IO</b> conserve un affichage texte de huit lignes et 40
+    colonnes utilise par les programmes TI-BASIC. Les commandes disponibles
+    sont reset, clear, disp, text, output, dialog, title, render et titlevalue.
+    Le lanceur l'utilise pour ClrIO, Disp, Text, Output et les blocs Dialog.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Ecrire puis restituer un texte positionne.</example_item_description>
+      <example_item_data><![CDATA[calculator.IO('reset');
+calculator.IO('output', 2, 5, 'PRET');
+texte = calculator.IO('render')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

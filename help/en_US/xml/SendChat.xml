@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>SendChat</keyword>
+  <title>SendChat</title>
+  <short_description>Send one chat value through the local calculator link port.</short_description>
+  <syntax>
+    <syntax_item>SendChat(value)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>SendChat</b> is the message-oriented alias of <b>SendCalc</b>.
+    The next <b>GetCalc</b> call returns and consumes the value.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Send a text message.</example_item_description>
+      <example_item_data><![CDATA[SendChat('hello')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

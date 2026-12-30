@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>percent</keyword>
+  <title>Percent operator</title>
+  <short_description>Divide a calculator expression by 100.</short_description>
+  <syntax>
+    <syntax_item>expression%</syntax_item>
+  </syntax>
+  <description>
+    <p>The postfix percent operator divides the preceding numeric value,
+    variable, grouped expression, list, or matrix by 100. It is available in
+    Home expressions and TI-BASIC programs.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate scalar and list percentages.</example_item_description>
+      <example_item_data><![CDATA[13%
+{1,10,100}%
+(20+30)%]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

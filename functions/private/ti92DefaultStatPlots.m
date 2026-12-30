@@ -1,0 +1,9 @@
+%=============================================================================
+function plots = ti92DefaultStatPlots()
+  definition = struct('defined', false, 'enabled', false, 'type', 1, ...
+  'xExpression', '', 'yExpression', '', 'frequencyExpression', '', ...
+  'categoryExpression', '', 'includeCategoryExpression', '', ...
+  'mark', 1, 'bucketSize', 1);
+  plots = repmat(definition, 1, 9);
+end
+%=============================================================================

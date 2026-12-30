@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Sequence</keyword>
+  <title>calculator.Sequence</title>
+  <short_description>Evalue une sequence finie de style calculatrice.</short_description>
+  <syntax>
+    <syntax_item>valeurs = calculator.Sequence(expression, variable, debut, fin)</syntax_item>
+    <syntax_item>valeurs = calculator.Sequence(expression, variable, debut, fin, pas)</syntax_item>
+    <syntax_item>valeurs = seq(expression, variable, debut, fin)</syntax_item>
+    <syntax_item>valeurs = seq(expression, variable, debut, fin, pas)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Sequence</b> evalue une expression pour chaque indice entier
+    de l'intervalle inclusif. Le pas vaut un par defaut. Les pas entiers
+    positifs et negatifs sont acceptes; zero est refuse. Les valeurs numeriques
+    sont renvoyees dans un vecteur ligne, tandis que les valeurs symboliques
+    exactes utilisent le texte de liste de la calculatrice.</p>
+    <p>Home et TI-BASIC reecrivent automatiquement <b>seq</b>. La variable
+    d'indice reste locale a la sequence et ne modifie pas une variable de meme
+    nom dans l'espace de travail.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Generer des sequences croissantes, decroissantes et symboliques.</example_item_description>
+      <example_item_data><![CDATA[seq(n^2,n,1,6)
+seq(n,n,5,1,-2)
+seq(a*n,n,1,3)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

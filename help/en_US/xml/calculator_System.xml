@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.System</keyword>
+  <title>calculator.System</title>
+  <short_description>Run TI-BASIC variable and system operations.</short_description>
+  <syntax>
+    <syntax_item>result = calculator.System(operation, ...)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.System</b> connects a running TI-BASIC program to the
+    calculator VAR-LINK state. Programs can create and select folders, copy,
+    move, rename, delete, lock, unlock, archive, and unarchive variables. The
+    runtime also implements getFold(), setFold(), getType(), NewProb, and
+    ClrHome. ClrHome clears the Home answer and entry histories.
+    Graph drawing, graph control, table, mode, unit, picture, graph database,
+    data, statistics, and stat plot commands use the same application state as
+    the Home screen. BldData, NewData, NewPlot, PlotsOn, PlotsOff, OneVar,
+    TwoVar, LinReg, QuadReg, CubicReg, QuartReg, LnReg, PowerReg, ExpReg,
+    MedMed, SinReg, Logistic, and ShowStat are available to programs.
+    SinReg accepts optional iteration and period estimates; Logistic accepts an
+    optional iteration count. Regression instructions
+    update regCoef, regeq, corr, r2, residual and descriptive variables. Graph system
+    variables such as xmin, xmax, tblStart, and deltaTbl can be read and stored.
+    Protected variables reject program assignments until they are unlocked or
+    unarchived.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Use system instructions in a program.</example_item_description>
+      <example_item_data><![CDATA[fig = Ti("Visible", "off");
+assignin("base", "ti92__programFigure", fig);
+folder = calculator.System("getfold")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

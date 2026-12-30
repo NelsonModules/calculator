@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Input</keyword>
+  <title>calculator.Input</title>
+  <short_description>Read a numeric or text program input.</short_description>
+  <syntax>
+    <syntax_item>value = calculator.Input(name, prompt)</syntax_item>
+    <syntax_item>value = calculator.Input(name, prompt, asString)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Input</b> opens a native input dialog when a visible calculator
+    is running. Hidden and automated runs reuse the named workspace value,
+    making Prompt, Input, InputStr and Request deterministic.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Reuse a prepared numeric value.</example_item_description>
+      <example_item_data><![CDATA[x = 12;
+value = calculator.Input('x', 'Value')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

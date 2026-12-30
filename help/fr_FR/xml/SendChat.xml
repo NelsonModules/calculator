@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>SendChat</keyword>
+  <title>SendChat</title>
+  <short_description>Envoie un message par le port Link local.</short_description>
+  <syntax>
+    <syntax_item>SendChat(valeur)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>SendChat</b> est l&apos;alias oriente message de <b>SendCalc</b>.
+    Le prochain appel a <b>GetCalc</b> renvoie et consomme la valeur.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Envoyer un message texte.</example_item_description>
+      <example_item_data><![CDATA[SendChat('bonjour')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

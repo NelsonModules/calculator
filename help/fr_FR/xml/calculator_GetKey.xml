@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.GetKey</keyword>
+  <title>calculator.GetKey</title>
+  <short_description>Lit le dernier code de touche de la calculatrice.</short_description>
+  <syntax>
+    <syntax_item>code = calculator.GetKey()</syntax_item>
+    <syntax_item>calculator.GetKey(code)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.GetKey</b> renvoie et consomme le dernier code de touche
+    physique, ou zero lorsqu'aucune touche n'attend. Fournir un code le place
+    en attente. Les expressions TI-BASIC getKey() sont traduites vers cette
+    fonction.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Placer puis consommer une touche de test.</example_item_description>
+      <example_item_data><![CDATA[calculator.GetKey(65);
+code = calculator.GetKey()]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

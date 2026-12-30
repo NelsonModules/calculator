@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.AngleUnit</keyword>
+  <title>calculator.AngleUnit</title>
+  <short_description>Interpret an angle in an explicit source unit.</short_description>
+  <syntax>
+    <syntax_item>result = calculator.AngleUnit(sourceUnit, input)</syntax_item>
+    <syntax_item>result = calculator.AngleUnit(sourceUnit, input, angleMode)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.AngleUnit</b> converts an angle explicitly supplied in DEG,
+    RAD, or DMS form to the selected angle mode. DMS input is a three-value
+    vector containing degrees, minutes, and seconds. Home and TI-BASIC expose
+    the friendlier deg(expression), rad(expression), and
+    dms(degrees,minutes,seconds) forms. Numeric degree and superscript-r
+    suffixes are also recognized. A value in degrees, minutes, and seconds can
+    be entered directly with the degree, prime, and double-prime symbols.
+    Symbolic DEG and RAD expressions remain exact.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Override the current angle mode.</example_item_description>
+      <example_item_data><![CDATA[sin(deg(60))
+sin(rad(pi/6))
+dms(45,22,14.3) 4DD]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

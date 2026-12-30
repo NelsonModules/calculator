@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Trig</keyword>
+  <title>calculator.Trig</title>
+  <short_description>Evalue les fonctions trigonometriques dans le mode angulaire choisi.</short_description>
+  <syntax>
+    <syntax_item>resultat = calculator.Trig(operation, entree)</syntax_item>
+    <syntax_item>resultat = calculator.Trig(operation, entree, modeAngle)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Trig</b> evalue les fonctions circulaires ou hyperboliques,
+    directes et inverses. RAD est le mode par defaut; DEG et GRAD sont aussi
+    acceptes pour les fonctions circulaires. Les scalaires et listes sont
+    evalues element par element. Les matrices carrees utilisent la fonction
+    matricielle correspondante et doivent etre diagonalisables. Les valeurs
+    complexes et expressions symboliques exactes sont gerees.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluer des expressions en degres et grades.</example_item_description>
+      <example_item_data><![CDATA[calculator.Trig("sin", 30, "DEG")
+calculator.Trig("cos", 200, "GRAD")
+calculator.Trig("asin", .5, "DEG")
+calculator.Trig("sinh", [0,1;-1,0])]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

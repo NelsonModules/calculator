@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Text</keyword>
+  <title>calculator.Text</title>
+  <short_description>Evaluate TI-BASIC string, list, and bit operations.</short_description>
+  <syntax>
+    <syntax_item>result = calculator.Text(operation, value, ...)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Text</b> implements the runtime behavior used by left(),
+    right(), mid(), inString(), char(), ord(), rotate(), and shift() in Home and
+    programs. A one-argument left() or right() comparison is handled by the
+    symbolic runtime instead.
+    Slice operations accept scalar strings and vectors. Rotate and shift accept
+    strings, numeric vectors, and signed 32-bit integers. Undefined numeric list
+    elements introduced by shift are represented internally by NaN and displayed
+    as <b>undef</b>.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Slice, rotate, and search strings.</example_item_description>
+      <example_item_data><![CDATA[a = calculator.Text("left", "Hello", 2)
+b = calculator.Text("rotate", "abcd")
+p = calculator.Text("inString", "Hello there", "the")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

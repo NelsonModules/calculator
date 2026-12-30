@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Log</keyword>
+  <title>calculator.Log</title>
+  <short_description>Evalue les logarithmes naturel et decimal.</short_description>
+  <syntax>
+    <syntax_item>valeur = calculator.Log(operation, entree)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Log</b> evalue <b>ln</b> pour le logarithme naturel ou
+    <b>log</b> pour le logarithme en base 10. Les listes sont evaluees element
+    par element. Une matrice carree utilise le logarithme matriciel.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluer les deux bases logarithmiques.</example_item_description>
+      <example_item_data><![CDATA[calculator.Log('ln', exp(1))
+calculator.Log('log', 100)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

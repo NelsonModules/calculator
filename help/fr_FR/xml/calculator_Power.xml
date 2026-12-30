@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Power</keyword>
+  <title>calculator.Power</title>
+  <short_description>Evalue les puissances de e et de 10.</short_description>
+  <syntax>
+    <syntax_item>valeur = calculator.Power(operation, entree)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Power</b> eleve <b>e</b> ou <b>10</b> a la puissance fournie.
+    Les listes sont evaluees element par element. Une matrice carree utilise
+    l'exponentielle matricielle.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluer les puissances naturelle et decimale.</example_item_description>
+      <example_item_data><![CDATA[calculator.Power('e', 1)
+calculator.Power('ten', [0,1,2])]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

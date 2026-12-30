@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.DisplayInstruction</keyword>
+  <title>calculator.DisplayInstruction</title>
+  <short_description>Execute a TI-BASIC display conversion instruction.</short_description>
+  <syntax>
+    <syntax_item>calculator.DisplayInstruction(operation, input)</syntax_item>
+    <syntax_item>calculator.DisplayInstruction(operation, input, angleMode)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.DisplayInstruction</b> prints the requested Bin, Dec, Hex, DD,
+    DMS, Polar, Rect, Cylind, or Sphere display form. Bin, Dec, Hex, DD, and
+    DMS update ans. Vector display forms preserve ans.
+    TI-BASIC source normally invokes this runtime through postfix forms such as
+    <b>pi/2 4DD</b> and <b>[1,3] 4Polar</b>.</p>
+  </description>
+</xmldoc>

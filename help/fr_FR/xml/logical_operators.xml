@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>operateurs logiques</keyword>
+  <title>Operateurs logiques</title>
+  <short_description>Combine des conditions scalaires, tableaux et symboliques.</short_description>
+  <syntax>
+    <syntax_item>condition and condition</syntax_item>
+    <syntax_item>condition or condition</syntax_item>
+    <syntax_item>condition xor condition</syntax_item>
+    <syntax_item>not condition</syntax_item>
+  </syntax>
+  <description>
+    <p>Les operateurs textuels combinent des scalaires ou tableaux booleens.
+    En mode exact, ils combinent aussi des relations symboliques. Lorsque tous
+    les operandes sont des entiers plutot que des conditions, les memes noms
+    conservent leur comportement signe sur 32 bits.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Combiner des conditions numeriques et symboliques.</example_item_description>
+      <example_item_data><![CDATA[1<2 and 2<3
+[1,2,3]>1 and [1,2,3]<3
+x>3 and x<4
+not (x=0)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

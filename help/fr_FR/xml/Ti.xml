@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>Ti</keyword>
+  <title>Ti</title>
+  <short_description>Ouvre une application de calculatrice inspiree de la TI-92.</short_description>
+  <syntax>
+    <syntax_item>Ti()</syntax_item>
+    <syntax_item>fig = Ti('Visible', visibility)</syntax_item>
+    <syntax_item>fig = Ti('Position', position)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>Ti</b> ouvre une app UI Nelson moderne inspiree du format TI-92.
+    Elle fournit un ecran Home pour les expressions, des claviers QWERTY et
+    numerique, des modes exact et approche, du calcul symbolique, des tables de
+    valeurs automatiques ou remplies manuellement, des graphes 2D interactifs,
+    des surfaces 3D, des graphes implicites
+    et de contour, des statistiques, un editeur Data/Matrix, des solveurs sur
+    intervalle et multivariables, des outils polynomiaux, matriciels et de
+    geometrie analytique, des conversions d'unites et de bases, des constantes
+    physiques, de la theorie des nombres, du calcul numerique, des outils de
+    probabilite et de finance avec frequence des paiements, choix debut/fin,
+    VAN, TRI, delais de recuperation et calendriers CSV de flux,
+    un lanceur de programmes,
+    un editeur de textes et scripts, la sauvegarde de session, un gestionnaire
+    VAR-LINK et un catalogue recherchable. Les entrees du catalogue peuvent
+    etre inserees dans Home ou ajoutees a l'editeur Program. Le calcul symbolique utilise
+    SymPy via le pont Python de Nelson.</p>
+    <p>MODE propose les formats vectoriels rectangulaire, cylindrique et
+    spherique, les affichages complexes reel, rectangulaire et polaire, les
+    angles RAD/DEG/GRAD et une precision de 3 a 12 chiffres affiches. Le
+    contraste LCD comporte dix niveaux persistants. Appuyer sur DIAM puis sur
+    la fleche gauche ou droite, ou utiliser le curseur synchronise de System
+    tools. Les expressions sin, cos, tan, asin, acos et atan saisies au clavier
+    suivent le mode angulaire pour les valeurs numeriques, complexes,
+    imbriquees et symboliques exactes. deg(expression), rad(expression),
+    dms(degres,minutes,secondes), les valeurs directes en degres-minutes-secondes,
+    le suffixe degre et le r en exposant choisissent explicitement l'unite
+    d'entree independamment de MODE. Le signe
+    pourcentage postfixe divise une valeur numerique, une variable, une
+    expression groupee, une liste ou une matrice par 100 dans Home et TI-BASIC.</p>
+    <p>Les entiers binaires et hexadecimaux utilisent les prefixes <b>0b</b> et
+    <b>0h</b>. Le mode Base choisit l'affichage decimal, binaire ou hexadecimal
+    des resultats entiers; les resultats fractionnaires restent decimaux. Les
+    modes Bin et Hex utilisent une arithmetique entiere signee sur 32 bits. Les
+    suffixes <b>4Bin</b>, <b>4Dec</b> et <b>4Hex</b> choisissent la base
+    d'affichage d'un seul resultat.</p>
+    <p>Les operateurs <b>not</b>, <b>and</b>, <b>or</b> et <b>xor</b> effectuent
+    des operations bit a bit signees sur 32 bits. Ils acceptent des operandes
+    decimaux, binaires et hexadecimaux. rotate() et shift() fournissent la
+    rotation sur 32 bits et le decalage arithmetique.</p>
+    <p>Le point d'exclamation postfixe calcule la factorielle des expressions
+    entieres positives ou nulles et de chaque element d'une liste ou matrice.
+    Le mode EXACT conserve les factorielles symboliques et les grands entiers.</p>
+    <p>L'espace symbolique comprend les commandes directes d'algebre et de
+    calcul ainsi qu'un menu etendu pour les fractions rationnelles, l'extraction
+    du numerateur et du denominateur, les transformations trigonometriques, les
+    inegalites, la decomposition complexe et le degre polynomial. Home et
+    TI-BASIC acceptent getNum, getDenom, comDenom, propFrac, tCollect, tExpand,
+    cFactor, cSolve, cZeros, nSolve, factor, expand, integrate, les formes
+    indexees sum et product, la sequence finie seq, solve et zeros sur les
+    reels, d, deSolve, limit, taylor, arcLen, nDeriv, nInt, fMin et fMax avec
+    des expressions symboliques non delimitees
+    par des guillemets. La derivation directe accepte les ordres entiers, dont
+    les ordres negatifs pour les integrations repetees. La resolution reelle
+    accepte les equations, les inegalites, les familles periodiques et les
+    systemes. Les equations differentielles acceptent les formes d'ordre un
+    ou deux, les valeurs
+    initiales et les conditions aux limites en deux points.</p>
+    <p>L'operateur <b>|</b> applique des substitutions temporaires et des
+    contraintes de domaine. Plusieurs clauses peuvent etre reliees par
+    <b>and</b>. Les contraintes ne modifient pas les variables de l'espace de
+    travail et restent disponibles dans les modes AUTO et EXACT.</p>
+    <p>L'espace graphique comprend un editeur Y= persistant avec fonctions
+    nommees, activation individuelle et style propre a chaque courbe. Il se
+    synchronise avec le champ rapide separe par des points-virgules et accepte
+    la syntaxe scalaire telle que <b>x^2</b> lors de l'echantillonnage. La fenetre
+    graphique propose le tracage, le zoom, la reinitialisation, le choix de
+    fonction, la valeur, la derivee, l'integrale adaptative, les zeros et extrema
+    affines, l'inflexion, l'intersection et la tangente.
+    Des reglages persistants controlent la grille, la visibilite des axes et
+    l'echelle identique des unites pour les traces 2D, avances, de table et 3D.
+    Les bases de graphes nommees conservent l'environnement graphique complet.
+    Elles sont stockees ou rappelees depuis Y=, filtrees dans VAR-LINK, ou
+    pilotees depuis Home avec <b>StoGDB(name)</b> et <b>RclGDB(name)</b>.
+    L'application Graph Drawing ajoute des droites, cercles, lignes horizontales
+    ou verticales, points, textes, fonctions, reciproques, tangentes, droites
+    point-pente, courbes parametriques ou polaires, zones ombrees et primitives
+    en pixels. Chaque objet dispose d'une couleur, d'un style et d'un mode
+    Tracer/Effacer/Inverser, puis reste conserve dans les sessions et les bases
+    de graphes. Home accepte <b>Line</b>, <b>Circle</b>, <b>LineHorz</b>,
+    <b>LineVert</b>, <b>LineTan</b>, <b>DrawSlp</b>, <b>DrawFunc</b>,
+    <b>DrawInv</b>, <b>DrawParm</b>, <b>DrawPol</b>, <b>Shade</b>, les
+    commandes de point <b>Pt*</b> et de pixel <b>Pxl*</b>. Les lignes de pixels
+    vont de 0 a 102 et les colonnes de 0 a 238; elles suivent la taille du viewer.
+    Home accepte aussi <b>FnOn</b>, <b>FnOff</b>, <b>Style</b>,
+    <b>Trace</b>, <b>DispG</b>, <b>DrwCtour</b> et les commandes de fenetre
+    <b>Zoom*</b>. ZoomBox selectionne deux coins directement dans le viewer;
+    Echap ou N annule la selection. La memoire ZoomSto est conservee dans les sessions. Les styles
+    comprennent Line, Dot, Square, Thick, Animate, Path, Above et Below.
+    Les variables systeme du graphe comme <b>xmin</b>, <b>xmax</b>,
+    <b>ymin</b>, <b>ymax</b>, les echelles, pas de pixels, facteurs de zoom et
+    plages parametriques, polaires, 3D ou de suites sont synchronisees avec
+    Home et conservees dans les sessions et bases de graphes. Elles acceptent
+    <b>valeur -&gt; xmin</b> ou <b>xmin=valeur</b>.
+    <b>BldData</b> cree sysData ou une variable nommee depuis les
+    echantillons du dernier graphe fonctionnel, statistique, parametrique,
+    polaire, de suite, ODE, contour ou 3D. <b>setGraph</b> regle les
+    coordonnees, l'ordre, la grille, les axes, les labels, le curseur principal
+    et cinq styles de rendu 3D.
+    L'espace Two Graph affiche deux fonctions avec des bornes independantes.
+    Chaque graphe peut etre selectionne, trace, copie, permute ou transfere
+    depuis et vers l'editeur Y= persistant.
+    L'application Graph Pictures capture le graphe courant dans une variable de
+    l'espace de travail, peut decouper une zone rectangulaire, affiche un apercu
+    et rappelle l'image a une ligne et colonne choisies par composition OR,
+    remplacement, AND ou XOR. Un clic sur l'apercu rappelle l'image selectionnee
+    avec le mode et la position courants. Home accepte
+    <b>StoPic(name,row,column,width,height)</b>,
+    <b>RclPic(name,row,column)</b>, <b>RplcPic(name,row,column)</b>,
+    <b>AndPic(name,row,column)</b> et <b>XorPic(name,row,column)</b>.
+    <b>NewPic(matrix,name,maxRow,maxCol)</b> cree une image depuis des coordonnees
+    de pixels. <b>CyclePic("pic",3,.5,4,-1)</b> anime pic1 a pic3 avec delai,
+    repetitions et sens direct ou aller-retour; le bouton Cycle devient Stop
+    pendant la lecture. VAR-LINK identifie ces images et leur contenu est
+    conserve avec l'espace de travail d'une session.
+    MODE conserve un mode
+    graphique global. Les touches Y= et GRAPH ouvrent les outils Function,
+    Parametric, Polar, Sequence, Differential Equation ou 3D selon ce choix,
+    egalement conserve dans les sessions. Le sous-ensemble TI-BASIC
+    prend en charge les affectations, listes indexees,
+    affichages, entrees nommees, conditions simples et structurees, branchements
+    Lbl/Goto, boucles validees, gestion structuree des erreurs, valeurs de retour
+    et definitions de fonctions. Les sous-programmes internes Prgm/Func gerent
+    les parametres, les variables Local et les appels imbriques. Program I/O
+    gere ClrIO, Disp, Text, Output positionne, les saisies numeriques et texte,
+    Prompt, Request, PopUp, les controles Dialog Title et DropDown, et getKey.
+    Les blocs Toolbar branchent vers les labels selectionnes. Les blocs Custom
+    redefinissent le menu F1-F8 persistant, active ou desactive par CustmOn et
+    CustmOff. Les expressions Home et programme gerent aussi expr(), string(),
+    format(), left(),
+    right(), mid(), inString(), char(), ord(), rotate(), shift() et l'ajout de
+    chaines. left() et right() extraient les cotes d'une equation ou d'une
+    inegalite. L'operateur <b>#</b> lit ou ecrit une variable dont le nom est
+    fourni par une variable textuelle ou une expression textuelle entre
+    parentheses. approx() et exact() imposent la conversion du resultat, et
+    simult() resout les systemes lineaires. eigVl() et eigVc() renvoient les
+    systemes propres; les instructions LU et QR stockent les matrices nommees
+    des factorisations. Le texte entre guillemets est preserve pendant la
+    traduction. P4Rx() et P4Ry() convertissent un rayon et un angle polaires
+    en coordonnees rectangulaires; R4Pr() et R4Pq() convertissent des
+    coordonnees rectangulaires en rayon et angle polaires. Ces commandes
+    suivent le mode RAD, DEG ou GRAD selectionne. Terminer une saisie par
+    <b>4DD</b>, <b>4DMS</b>, <b>4Polar</b>, <b>4Rect</b>, <b>4Cylind</b> ou
+    <b>4Sphere</b> demande le format d'affichage correspondant. Les affichages
+    vectoriels ne modifient pas ans.
+    DispHome, DispG et DispTbl changent l'espace visible. Les blocs
+    Try exposent errornum et gerent ClrErr et PassErr.
+    Les expressions de listes et matrices comprennent les conversions par
+    lignes, la concatenation, les dimensions, normes, operations de lignes,
+    formes echelonnees, produits vectoriels, evaluations polynomiales,
+    sous-matrices et sommes ou produits sur une plage.
+    Les expressions numeriques comprennent quotient et reste signes, parties
+    entiere et fractionnaire, operations de comptage, arrondi a douze chiffres
+    significatifs, entiers aleatoires bornes, echantillons normaux, matrices
+    dont les valeurs vont de -9 a 9 et textes polynomiaux aleatoires.
+    Il fournit aussi creation de listes et matrices, remplissage, tri,
+    dimensions, sommes cumulees et differences finies. L'evaluateur Home
+    gere <b>ans()</b> et <b>entry()</b> avec des indices litteraux de 1 a 99.
+    L'indice 1 rappelle le dernier resultat valide ou la derniere saisie
+    evaluee. ClrHome et le bouton d'effacement Home reinitialisent les deux
+    historiques, qui sont aussi conserves dans les sessions. La commande
+    <b>History &gt; Text</b> exporte les saisies Home vers l'editeur Text en mode
+    Home. L'execution du document rejoue chaque ligne non commentee par le
+    repartiteur de commandes de la calculatrice, conserve la saisie en cours et
+    s'arrete a la premiere commande en echec. L'editeur statistique
+    comprend dix modeles de regression avec courbes ajustees et diagnostic des
+    residus. LinReg, QuadReg, CubicReg, QuartReg, LnReg, PowerReg, ExpReg et
+    MedMed, SinReg et Logistic sont aussi disponibles depuis Home et les programmes ; ils mettent
+    a jour regCoef, regeq, corr, r2, les residus et les variables statistiques
+    descriptives. Les statistiques comprennent aussi des frequences entieres, des masques
+    de categories, 13 analyses d'inference comprenant les procedures z, de
+    proportions et du khi-deux, ainsi que 17
+    distributions de probabilite tracables et echantillonnables. Les
+    echantillons generes sont transferes vers Data/Matrix. Les tables suivent le
+    mode graphique global et proposent des colonnes dynamiques pour plusieurs
+    fonctions, les courbes parametriques et polaires, les suites, les etats des
+    equations differentielles et les surfaces 3D echantillonnees. Les tables de
+    fonctions acceptent aussi une plage generee ou des valeurs individuelles.
+    Home accepte <b>Table</b>, <b>DispTbl</b>, <b>ClrTable</b> et
+    <b>setTable</b>. Les variables synchronisees <b>tblStart</b>, <b>@tbl</b>,
+    <b>deltaTbl</b> et <b>tblInput</b> pilotent les tables automatiques et Ask.
+    L'echantillonnage Graph-to-Table et les deux reglages de table sont conserves
+    dans les sessions et les bases de graphes. Les calendriers d'amortissement
+    peuvent etre exportes en CSV. Home accepte les
+    definitions de fonctions de style calculatrice, par exemple
+    <b>x^2 + 1 -&gt; f(x)</b>, et les sessions sauvegardees conservent ces fonctions.</p>
+    <p>L'espace Custom Menu definit un titre et plusieurs elements inserables
+    pour chaque touche F1 a F8. Le menu est active depuis l'editeur ou avec
+    <b>CustmOn</b>, desactive avec <b>CustmOff</b>, restaurable par defaut et
+    conserve dans les fichiers de session. <b>ClrHome</b> efface Home et
+    <b>NewProb</b> efface les variables d'une lettre non protegees, les graphes
+    actifs, la table et les sorties temporaires sans reinitialiser tout l'espace.</p>
+    <p>Les graphes d'equations differentielles proposent un solveur adaptatif,
+    Euler et RK4 a pas fixe. Les equations scalaires peuvent afficher un champ
+    de directions et les valeurs initiales vectorielles definissent un systeme.</p>
+    <p>L'application Lists fournit le tri, les transformations cumulatives,
+    les differences, les statistiques mobiles, les rangs, la normalisation,
+    les operations ensemblistes, les produits vectoriels, la correlation,
+    l'interpolation et les expressions de transformation ou de filtrage. Les
+    resultats peuvent etre traces ou transferes vers Data/Matrix.</p>
+    <p>L'application Vector / Complex propose normes, projections, rejets,
+    produits, rotations planes ou autour d'un axe, conversions de coordonnees,
+    decomposition complexe, formes polaires et racines complexes. Les resultats
+    peuvent etre envoyes vers Home ou Data/Matrix.</p>
+    <p>L'espace Matrix propose 40 operations : resolutions lineaires et moindres
+    carres, reduction de lignes, decompositions en valeurs propres, LU, QR,
+    valeurs singulieres, Schur et Hessenberg, exponentielle, logarithme et racine
+    carree matriciels, espaces nul et colonne, conditionnement, diagnostics de
+    symetrie et positivite, concatenation, traces spectraux et transfert vers
+    Home ou Data.</p>
+    <p>L'espace Numeric Calculus propose 30 operations : derivees jusqu'a l'ordre
+    8, integrales et metriques globales, limites laterales et bilaterales, racines
+    affinees, points stationnaires et d'inflexion, longueurs d'arc, surfaces et
+    volumes de revolution, coefficients de Taylor et Fourier, iterations de
+    Newton, tables de fonction, derivee et integrale cumulee, traces et transfert
+    vers Data.</p>
+    <p>L'espace Solver propose 24 operations pour les racines, encadrements,
+    tables d'iterations, controles de residu, multiplicite, extrema,
+    intersections, racines polynomiales, resolution multivariable native par
+    Newton, residus de systemes, Jacobiennes et conditionnement. Les equations,
+    systemes et inegalites exacts utilisent le pont symbolique optionnel. Les
+    resultats numeriques peuvent etre traces ou transferes vers Home et Data.</p>
+    <p>L'espace Polynomial propose l'arithmetique, quotient et reste,
+    composition, racines, extrema, ajustement, interpolation, matrices
+    compagnons, polynomes caracteristiques, integration et transformations de
+    variable.</p>
+    <p>L'espace Geometry conserve des objets de construction reutilisables :
+    points, segments, droites, demi-droites, vecteurs, cercles, milieux,
+    mediatrices, translations, symetries, rotations et ellipses. La construction
+    complete peut etre tracee et reste conservee dans les fichiers de session.</p>
+    <p>La conversion propose plus de 175 unites classees par categorie pour les
+    grandeurs mecaniques, electriques, thermiques, fluidiques, magnetiques,
+    scientifiques et informatiques. La categorie et les unites choisies sont
+    conservees dans les sessions.</p>
+    <p>L'espace Conics analyse une equation quadratique generale. Il classe les
+    coniques reelles, imaginaires et degenerees puis calcule centres ou sommets,
+    axes principaux, excentricite, foyers, directrices, asymptotes, tangentes et
+    points echantillonnes. Les resultats peuvent etre traces ou transferes vers Data.</p>
+    <p>L'espace Sequences accepte les formules explicites et les recurrences. Il
+    calcule differences, rapports, sommes et produits partiels, statistiques
+    progressives, monotonie, estimations de convergence, acceleration d'Aitken,
+    sommes de series, modeles arithmetiques, geometriques, polynomiaux et
+    recurrents, recherches de cible et traces. Les resultats numeriques peuvent
+    etre transferes vers Data.</p>
+    <p>L'espace Transforms propose DFT et DFT inverse, spectres d'amplitude, de
+    phase, de puissance, unilateral et fenetre, convolution, correlation croisee,
+    autocorrelation, operations circulaires, moyennes mobiles, enveloppes RMS,
+    energie cumulee et diagnostics spectraux. Les transformees symboliques de
+    Laplace et de Fourier sont aussi disponibles via le pont symbolique optionnel.</p>
+    <p>L'espace Differential Equations resout les problemes de valeurs initiales
+    scalaires et vectoriels avec les methodes adaptative, Euler et RK4. Il propose
+    etats interpoles et finaux, extrema, integrales et moyennes temporelles,
+    franchissements, portraits de phase, analyse des equilibres et de leur
+    stabilite, Jacobiennes numeriques, valeurs propres linearisees, comparaisons
+    de solveurs, champs de directions et diagnostics de derive d'energie.</p>
+    <p>L'espace Memory separe la RAM et l'archive emulees, inclut l'occupation
+    de l'historique Home et regroupe les octets par type de variable. Il affiche
+    les plus grosses variables et leur emplacement, actualise l'espace de travail,
+    ouvre VAR-LINK pour la gestion individuelle et propose le meme nettoyage
+    respectueux des variables protegees que NewProb.</p>
+    <p>VAR-LINK inventorie les valeurs de l'espace de travail avec leur type,
+    leurs dimensions et leur occupation memoire. Les valeurs peuvent etre
+    filtrees par dossier virtuel ou par type, rappelees, copiees, renommees,
+    deplacees et supprimees. Les indicateurs de verrouillage et d'archivage
+    protegent les operations destructives et sont conserves dans les sessions.
+    Home accepte <b>getFold</b>, <b>setFold</b>, <b>NewFold</b>,
+    <b>DelFold</b>, <b>MoveVar</b>, <b>CopyVar</b>, <b>Rename</b>,
+    <b>DelVar</b>, <b>getType</b>, <b>Lock</b>, <b>Unlock</b>,
+    <b>Archive</b> et <b>Unarchiv</b>. Le dossier courant est persistant,
+    MoveVar cree sa destination et une variable archivee est verrouillee
+    automatiquement.</p>
+    <p>L'espace Link transfere les variables selectionnees dans des paquets
+    portables <b>.nlnk</b>. Select All et Clear gerent la selection ; Receive
+    propose les politiques de conflit remplacement, saut et renommage
+    automatique. Le dossier et les etats verrouille/archive peuvent etre
+    conserves. Backup All enregistre la session complete et Restore Backup la
+    restaure. Home accepte <b>SendCalc(variable)</b>, <b>SendChat(variable)</b>
+    et <b>GetCalc(cible)</b> pour echanger une variable par le port Link local.</p>
+    <p>Home accepte aussi <b>getConfg</b>, <b>getMode</b>, <b>setMode</b>,
+    <b>getUnits</b>, <b>setUnits</b> et <b>switch</b>. Les commandes de mode
+    consultent ou modifient le graphe, les chiffres affiches, l'angle, le format
+    exponentiel, les complexes, les vecteurs, l'affichage formate, l'ecran
+    partage, le type de resultat et la base numerique. <b>getMode("ALL")</b>
+    renvoie une liste reutilisable et setMode renvoie le reglage precedent.
+    Les commandes d'unites gerent les valeurs SI, ENG/US et les valeurs
+    personnalisees par categorie. Ces reglages sont conserves dans les sessions.</p>
+    <p>L'ecran LCD alterne entre les etats Home et Applications. Home conserve
+    les six dernieres lignes de saisie et de resultat. APPS affiche le lanceur,
+    puis la selection d'une application restaure l'historique Home.</p>
+    <p>Les espaces d'application possedent des onglets courts et contrastes.
+    La barre reste navigable avec ses fleches de defilement dans une fenetre
+    compacte et chaque libelle suit son espace en mode ecran partage.</p>
+    <p>Les proprietes portables des tables, onglets et timers permettent de
+    creer, redimensionner et fermer l'application avec les environnements
+    compatibles. La croix de la barre de titre nettoie au mieux les timers,
+    fenetres de trace et fichiers temporaires avant de supprimer la fenetre
+    principale. <b>DeleteFcn</b> fournit le meme chemin de nettoyage lors d'une
+    suppression directe lorsque l'environnement le prend en charge. Le
+    contraste des onglets suit la palette native.</p>
+    <p>MODE configure un ecran partage persistant gauche-droite ou haut-bas avec
+    les proportions 1:1, 1:2 ou 2:1. Chaque panneau contient un espace
+    d'application actif, la bordure mise en evidence indique le panneau actif,
+    et l'ouverture d'une autre application remplace uniquement ce panneau. Tab
+    change de panneau actif. Des selections successives de Home activent Home
+    puis reviennent a l'ecran Home en pleine taille.</p>
+    <p>La fenetre demarre avec les proportions 3:2 de la calculatrice et reste
+    limitee a l'espace disponible. Le redimensionnement interactif verrouille
+    la fenetre sur ce rapport, conserve le fond peint et regroupe les evenements
+    repetes avant de recalculer la disposition des controles. Un moniteur leger
+    recupere les changements de taille natifs lorsqu'un callback manque. La vue normale
+    demarre a 1020 par 680 pixels et reste limitee a 1050 par 700 pixels. Les
+    ecrans partages gauche-droite et haut-bas
+    ne s'etendent que sur leur axe de travail, jusqu'a 1420 par 700 et 1050 par
+    1040 pixels, puis sont encore reduits sur les ecrans plus petits. Une
+    demande de maximisation restaure la fenetre normale bornee pour eviter de
+    laisser les controles a rapport fixe dans un coin d'une zone client
+    surdimensionnee. Les
+    fenetres graphiques se redimensionnent immediatement puis recalculent l'image
+    a leur taille finale. Sous Windows, la compensation du DPI effectif reste
+    limitee au canevas racine. Les controles descendants et les polices gardent
+    les coordonnees logiques de la fenetre, ce qui evite une double mise a
+    l'echelle dans une fenetre compacte.</p>
+    <p>Chaque callback interactif est protege par une barriere d'erreur commune.
+    Une defaillance inattendue est signalee dans Home avec l'etat ERROR et la
+    calculatrice reste utilisable. L'execution de code machine, les applications
+    installables et les unites integrees directement aux expressions ne sont
+    volontairement pas disponibles ; leur utilisation produit un diagnostic
+    explicite. Les conversions d'unites restent accessibles dans l'espace Unit
+    Conversion et les conversions de temperature avec <b>tmpCnv</b>.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Ouvrir l'application.</example_item_description>
+      <example_item_data><![CDATA[Ti()]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Creer l'application cachee pour les tests.</example_item_description>
+      <example_item_data><![CDATA[fig = Ti('Visible', 'off');
+close(fig)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

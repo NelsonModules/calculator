@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.ErrorNumber</keyword>
+  <title>calculator.ErrorNumber</title>
+  <short_description>Map a program exception to a calculator error number.</short_description>
+  <syntax>
+    <syntax_item>number = calculator.ErrorNumber(exception)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.ErrorNumber</b> maps an exception identifier and message to the
+    numeric error categories exposed through errornum in a Try block.</p>
+  </description>
+</xmldoc>

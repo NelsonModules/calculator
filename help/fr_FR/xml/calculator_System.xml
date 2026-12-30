@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.System</keyword>
+  <title>calculator.System</title>
+  <short_description>Execute les operations TI-BASIC de variables et de systeme.</short_description>
+  <syntax>
+    <syntax_item>resultat = calculator.System(operation, ...)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.System</b> relie un programme TI-BASIC en cours d'execution a
+    l'etat VAR-LINK de la calculatrice. Les programmes peuvent creer et
+    selectionner des dossiers, copier, deplacer, renommer, supprimer,
+    verrouiller, deverrouiller, archiver et desarchiver des variables. Le
+    runtime implemente aussi getFold(), setFold(), getType(), NewProb et
+    ClrHome. ClrHome efface les historiques de resultats et de saisies Home. Les
+    commandes de dessin, graphe, table, mode, unites, images, bases graphiques,
+    donnees, statistiques et traces statistiques utilisent le meme etat que
+    l'ecran Home. BldData, NewData, NewPlot, PlotsOn, PlotsOff, OneVar, TwoVar,
+    LinReg, QuadReg, CubicReg, QuartReg, LnReg, PowerReg, ExpReg, MedMed,
+    SinReg, Logistic et ShowStat sont disponibles dans les programmes. SinReg
+    accepte des estimations optionnelles d'iterations et de periode ; Logistic
+    accepte un nombre optionnel d'iterations. Les regressions mettent a
+    jour regCoef, regeq, corr, r2, les residus et les variables descriptives.
+    Les variables systeme telles que
+    xmin, xmax, tblStart et deltaTbl peuvent etre lues et modifiees. Les variables
+    protegees refusent les affectations tant qu'elles ne sont pas deverrouillees
+    ou desarchivees.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Utiliser des instructions systeme dans un programme.</example_item_description>
+      <example_item_data><![CDATA[fig = Ti("Visible", "off");
+assignin("base", "ti92__programFigure", fig);
+dossier = calculator.System("getfold")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

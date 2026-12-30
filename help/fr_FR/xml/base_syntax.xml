@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>bases numeriques</keyword>
+  <title>Syntaxe des bases numeriques</title>
+  <short_description>Saisit et affiche des entiers signes sur 32 bits en binaire, decimal ou hexadecimal.</short_description>
+  <syntax>
+    <syntax_item>0b chiffresBinaires</syntax_item>
+    <syntax_item>0h chiffresHexadecimaux</syntax_item>
+    <syntax_item>entier 4Bin</syntax_item>
+    <syntax_item>entier 4Dec</syntax_item>
+    <syntax_item>entier 4Hex</syntax_item>
+  </syntax>
+  <description>
+    <p>Prefixer la saisie par <b>0b</b> pour le binaire ou <b>0h</b> pour
+    l'hexadecimal. Les prefixes restent obligatoires quel que soit le mode Base.
+    Les modes Bin et Hex affichent les resultats entiers dans la base choisie;
+    les resultats fractionnaires restent decimaux. Dans ces modes, le calcul
+    entier est ramene a une valeur signee sur 32 bits.</p>
+    <p>Les operateurs d'affichage postfixes choisissent une base pour un seul
+    resultat. Les resultats Bin et Hex negatifs utilisent leur representation
+    complete en complement a deux sur 32 bits.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Melanger des litteraux et choisir une base d'affichage.</example_item_description>
+      <example_item_data><![CDATA[0b10+0hF+10
+256 4Bin
+0h1F 4Dec
+0b111100001111 4Hex]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

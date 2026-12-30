@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Symbolic</keyword>
+  <title>calculator.Symbolic</title>
+  <short_description>Evalue les operations symboliques de la calculatrice.</short_description>
+  <syntax>
+    <syntax_item>resultat = calculator.Symbolic(operation, expression)</syntax_item>
+    <syntax_item>resultat = calculator.Symbolic(operation, expression, variable)</syntax_item>
+    <syntax_item>resultat = calculator.Symbolic(&quot;nsolve&quot;, equation, variable, estimation)</syntax_item>
+    <syntax_item>resultat = calculator.Symbolic(operation, expression, variable, parametre, secondaire)</syntax_item>
+    <syntax_item>resultat = expression | substitution_ou_contrainte</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Symbolic</b> est le moteur commun de getNum, getDenom,
+    comDenom, propFrac, tCollect, tExpand, cFactor, cSolve, cZeros, nSolve,
+    factor, expand, integrate, les formes indexees sum et product, solve,
+    zeros, approx, exact, l'extraction symbolique left et right, limit, taylor,
+    arcLen, nDeriv, nInt, d, deSolve, fMin et fMax.
+    Home et TI-BASIC reecrivent automatiquement leurs arguments symboliques
+    non delimites. Les operations renvoient un texte d'expression. nSolve,
+    nInt et arcLen renvoient une valeur numerique reelle lorsque leur resultat
+    est numerique. Une direction negative choisit la limite a gauche, une
+    direction positive celle a droite, et zero les deux cotes. Le calcul
+    symbolique requiert le pont Python et SymPy.</p>
+    <p>L'operateur with applique des substitutions temporaires comme
+    <b>x=3 and y=4</b> sans modifier les variables de l'espace de travail. Avec
+    fMin et fMax, les inegalites sur la variable d'optimisation limitent le
+    domaine reel. Les contraintes de signe sur les parametres symboliques
+    fournissent les hypotheses de la recherche d'extremum global.</p>
+    <p><b>d(expression, variable, ordre)</b> accepte les ordres entiers. Zero
+    conserve l'expression et un ordre negatif effectue des integrations
+    symboliques repetees. Les listes et matrices sont traitees element par
+    element. Une valeur stockee ou une substitution with est appliquee apres
+    la derivation.</p>
+    <p><b>deSolve(equation, independante, dependante)</b> accepte les equations
+    d'ordre un et deux ecrites avec des symboles prime. Les conditions reliees
+    par <b>and</b> definissent des valeurs initiales ou des conditions aux
+    limites en deux points. Les solutions generales utilisent les constantes
+    <b>@1</b>, <b>@2</b>, et ainsi de suite.</p>
+    <p><b>factor</b> et <b>expand</b> transforment les expressions exactes
+    scalaires, listes ou matrices. <b>integrate</b> accepte les integrales
+    indefinies, une constante de valeur inferieure ou deux bornes definies.
+    Les formes a quatre arguments <b>sum</b> et <b>product</b> evaluent des
+    intervalles indexes finis ou symboliques.</p>
+    <p><b>solve</b> travaille sur le domaine reel avec des equations, des
+    inegalites, des conjonctions, des listes d'equations, des listes de
+    variables et des contraintes facultatives. Les solutions periodiques
+    utilisent des parametres entiers tels que <b>@n1</b>. <b>zeros</b> renvoie
+    uniquement les valeurs reelles correspondantes.</p>
+    <p><b>approx</b> force l'evaluation decimale, tandis que <b>exact</b>
+    remplace les coefficients decimaux par des valeurs rationnelles avec une
+    tolerance facultative. Un appel <b>left</b> ou <b>right</b> a un argument
+    extrait le cote correspondant d'une equation ou d'une inegalite.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Extraire un numerateur et factoriser sur les complexes.</example_item_description>
+      <example_item_data><![CDATA[getNum(1/x+1/y)
+cFactor(x^2+4/9)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Transformer, integrer et agreger des expressions exactes.</example_item_description>
+      <example_item_data><![CDATA[factor(x^2-3,x)
+expand((x+y+1)^2)
+integrate(x^2,x,0,2)
+sum(k^2,k,1,n)
+product(k^2,k,1,n)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Resoudre des equations, inegalites et systemes reels.</example_item_description>
+      <example_item_data><![CDATA[solve(x^2-x-2=0,x)
+solve(sin(x)=0,x)
+solve(x^2=4,x)|x>0
+solve({x+y=3,x-y=1},{x,y})
+zeros(x^2-x-2,x)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Deriver et resoudre des equations differentielles.</example_item_description>
+      <example_item_data><![CDATA[d(3x^3-x+7,x)
+d(x^2,x,-1)
+d(x^3,x)|x=5
+deSolve(y'=y and y(0)=2,x,y)
+deSolve(y''+y=0 and y(0)=0 and y'(0)=1,x,y)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Evaluer les operations directes de calcul.</example_item_description>
+      <example_item_data><![CDATA[limit(sin(x)/x,x,0)
+taylor(sin(x),x,6)
+arcLen(cos(x),x,0,pi)
+nDeriv(x^3,x,.01)
+nInt(exp(-x^2),x,-1,1)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Trouver les extrema globaux et asymptotiques.</example_item_description>
+      <example_item_data><![CDATA[fMin((x-3)^2,x)
+fMax(-(x-2)^2+5,x)
+fMax(x^3,x)
+fMax(sin(x),x)]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Contraindre les extrema et substituer des valeurs temporaires.</example_item_description>
+      <example_item_data><![CDATA[fMax(.5*x^3-x-2,x)|x<=1
+fMin(a*x^2,x)|a>0 and x>1
+x^2+y|x=3 and y=4
+sqrt(x^2)|x>0]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

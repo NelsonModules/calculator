@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Input</keyword>
+  <title>calculator.Input</title>
+  <short_description>Lit une entree numerique ou textuelle de programme.</short_description>
+  <syntax>
+    <syntax_item>valeur = calculator.Input(nom, invite)</syntax_item>
+    <syntax_item>valeur = calculator.Input(nom, invite, commeTexte)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Input</b> ouvre une boite de saisie native lorsqu'une
+    calculatrice visible est active. Les executions cachees et automatisees
+    reutilisent la valeur nommee de l'espace de travail pour rendre Prompt,
+    Input, InputStr et Request deterministes.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Reutiliser une valeur numerique preparee.</example_item_description>
+      <example_item_data><![CDATA[x = 12;
+valeur = calculator.Input('x', 'Valeur')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

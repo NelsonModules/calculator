@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>part</keyword>
+  <title>part</title>
+  <short_description>Inspecter les parties principales d'une expression symbolique.</short_description>
+  <syntax>
+    <syntax_item>nombre = part(expression)</syntax_item>
+    <syntax_item>operateur = part(expression, 0)</syntax_item>
+    <syntax_item>operande = part(expression, indice)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>part</b> simplifie une expression et renvoie son nombre d'operandes
+    principales. L'indice zero renvoie la fonction ou l'operateur principal.
+    Un indice positif base sur un renvoie l'operande correspondant sous forme
+    numerique ou textuelle. Home et TI-BASIC preservent l'expression non evaluee.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Inspecter une expression fonctionnelle.</example_item_description>
+      <example_item_data><![CDATA[nombre = part("cos(pi*x+3)")
+operateur = part("cos(pi*x+3)", 0)
+argument = part("cos(pi*x+3)", 1)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

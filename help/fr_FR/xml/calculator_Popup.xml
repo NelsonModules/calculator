@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Popup</keyword>
+  <title>calculator.Popup</title>
+  <short_description>Selectionne un element pour un programme TI-BASIC.</short_description>
+  <syntax>
+    <syntax_item>indice = calculator.Popup(elements, nom)</syntax_item>
+    <syntax_item>indice = calculator.Popup(elements, nom, titre)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Popup</b> affiche une liste native a selection unique pour une
+    calculatrice visible. Une execution cachee conserve une selection nommee
+    valide ou choisit le premier element. PopUp et DropDown des blocs Dialog
+    utilisent cette fonction.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Choisir parmi deux modes.</example_item_description>
+      <example_item_data><![CDATA[mode = 2;
+mode = calculator.Popup({'Auto', 'Exact'}, 'mode', 'Mode')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

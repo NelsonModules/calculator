@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>exponentials</keyword>
+  <title>Exponentials</title>
+  <short_description>Raise e or 10 to scalar, list, and matrix powers.</short_description>
+  <syntax>
+    <syntax_item>e^(expression)</syntax_item>
+    <syntax_item>exp(expression)</syntax_item>
+    <syntax_item>10^(expression)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>e^</b> and <b>exp</b> evaluate the natural exponential. <b>10^</b>
+    evaluates a decimal power. Lists are evaluated element by element, while a
+    square matrix uses a matrix exponential. Exact mode retains symbolic powers.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate exponentials.</example_item_description>
+      <example_item_data><![CDATA[e^(1)
+10^(2)
+10^([0,1,2])]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

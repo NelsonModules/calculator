@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>logical operators</keyword>
+  <title>Logical operators</title>
+  <short_description>Combine scalar, array, and symbolic conditions.</short_description>
+  <syntax>
+    <syntax_item>condition and condition</syntax_item>
+    <syntax_item>condition or condition</syntax_item>
+    <syntax_item>condition xor condition</syntax_item>
+    <syntax_item>not condition</syntax_item>
+  </syntax>
+  <description>
+    <p>The textual operators combine Boolean scalars or arrays. In exact mode,
+    they also combine symbolic relations. When all operands are integers rather
+    than conditions, the same names retain their signed 32-bit behavior.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Combine numeric and symbolic conditions.</example_item_description>
+      <example_item_data><![CDATA[1<2 and 2<3
+[1,2,3]>1 and [1,2,3]<3
+x>3 and x<4
+not (x=0)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

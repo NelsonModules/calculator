@@ -1,0 +1,16 @@
+%=============================================================================
+function command = ti92SymbolicOperationCommand(label)
+  labels = {'Partial fractions', 'Series', 'Sum', 'Product', ...
+  'Common denominator', 'Cancel factors', 'Numerator', 'Denominator', ...
+  'Trig expand', 'Trig simplify', 'Collect powers', 'Solve inequality', ...
+  'Complex expand', 'Real part', 'Imaginary part', 'Polynomial degree'};
+  commands = {'apart', 'series', 'summation', 'product', 'together', ...
+  'cancel', 'numerator', 'denominator', 'trigexpand', 'trigsimplify', ...
+  'collect', 'inequality', 'complexexpand', 'realpart', 'imagpart', 'degree'};
+  index = find(strcmp(char(label), labels), 1);
+  if isempty(index)
+    error('calculator:Ti:symbolicOperation', 'Unknown symbolic operation: %s', char(label));
+  end
+  command = commands{index};
+end
+%=============================================================================

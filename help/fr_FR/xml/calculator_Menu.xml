@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Menu</keyword>
+  <title>calculator.Menu</title>
+  <short_description>Gere les blocs Toolbar et Custom de TI-BASIC.</short_description>
+  <syntax>
+    <syntax_item>calculator.Menu(commande, arguments)</syntax_item>
+    <syntax_item>definitions = calculator.Menu('definitions')</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Menu</b> est le moteur de menus utilise par les blocs Toolbar
+    et Custom. Les selections Toolbar renvoient leur label cible. Les
+    definitions Custom mettent a jour les menus F1-F8 de la calculatrice et
+    CustmOn ou CustmOff les active ou les desactive. La commande queue fixe une
+    selection deterministe pour une execution cachee ou automatisee.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Preparer le second choix Toolbar.</example_item_description>
+      <example_item_data><![CDATA[calculator.Menu('queue', 2)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

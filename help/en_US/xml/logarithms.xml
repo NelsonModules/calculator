@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>logarithms</keyword>
+  <title>Logarithms</title>
+  <short_description>Use natural and base-10 logarithms in calculator expressions.</short_description>
+  <syntax>
+    <syntax_item>ln(expression)</syntax_item>
+    <syntax_item>log(expression)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>ln</b> evaluates the natural logarithm. <b>log</b> evaluates the
+    base-10 logarithm. Both forms accept numbers, lists, and square matrices,
+    and remain available in exact symbolic expressions.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Compare natural and decimal logarithms.</example_item_description>
+      <example_item_data><![CDATA[ln(exp(1))
+log(100)
+log([10,100,1000])]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

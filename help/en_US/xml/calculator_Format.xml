@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Format</keyword>
+  <title>calculator.Format</title>
+  <short_description>Format a numeric program value as text.</short_description>
+  <syntax>
+    <syntax_item>text = calculator.Format(value)</syntax_item>
+    <syntax_item>text = calculator.Format(value, specification)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Format</b> returns a scalar string. Specifications use F for
+    fixed, S for scientific, E for engineering, or G for grouped fixed format.
+    The optional number selects decimal digits. A group separator can follow G,
+    and the optional <b>,Rc</b> suffix replaces the radix character with c.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Format fixed and grouped values.</example_item_description>
+      <example_item_data><![CDATA[a = calculator.Format(1.234567, "f3")
+b = calculator.Format(1234.567, "g3")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

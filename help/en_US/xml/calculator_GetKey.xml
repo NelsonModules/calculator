@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.GetKey</keyword>
+  <title>calculator.GetKey</title>
+  <short_description>Read the latest calculator key code.</short_description>
+  <syntax>
+    <syntax_item>code = calculator.GetKey()</syntax_item>
+    <syntax_item>calculator.GetKey(code)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.GetKey</b> returns and consumes the latest physical key code,
+    or zero when no key is queued. Supplying a code queues it. TI-BASIC
+    getKey() expressions are translated to this function.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Queue and consume a test key.</example_item_description>
+      <example_item_data><![CDATA[calculator.GetKey(65);
+code = calculator.GetKey()]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

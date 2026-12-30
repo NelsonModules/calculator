@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>bitwise operators</keyword>
+  <title>Bitwise operators</title>
+  <short_description>Compare and complement signed 32-bit integers.</short_description>
+  <syntax>
+    <syntax_item>not integer</syntax_item>
+    <syntax_item>integer and integer</syntax_item>
+    <syntax_item>integer or integer</syntax_item>
+    <syntax_item>integer xor integer</syntax_item>
+  </syntax>
+  <description>
+    <p>The textual operators work bit by bit on signed 32-bit integers.
+    <b>not</b> has the highest precedence, followed by <b>and</b>, then
+    <b>or</b> and <b>xor</b>. Parentheses can override this order. Binary,
+    hexadecimal, and decimal integer operands can be mixed.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Use complement and bit comparisons.</example_item_description>
+      <example_item_data><![CDATA[not 0
+0h7AC36 and 0h3D5F
+1 or 2 and 3
+(1 or 2) and 1]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

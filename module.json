@@ -1,0 +1,19 @@
+{
+  "module": "calculator",
+  "title": "TI-92 inspired calculator",
+  "version": "1.0.0",
+  "author": "Allan CORNET",
+  "summary": "TI-92 inspired calculator for Nelson.",
+  "description": "Nelson toolbox providing a screen-fitted TI-92 inspired calculator application with CAS, graphing, data and programming tools.",
+  "license": "LGPL-3.0-or-later",
+  "builtin": false,
+  "platforms": [
+    "all"
+  ],
+  "nelson": ">=2.0.0",
+  "dependencies": {},
+  "keywords": [
+    "nelson",
+    "calculator"
+  ]
+}

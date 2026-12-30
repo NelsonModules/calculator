@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>exp4list</keyword>
+  <title>exp4list</title>
+  <short_description>Extract solution values from an expression.</short_description>
+  <syntax>
+    <syntax_item>values = exp4list(expression, variable)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>exp4list</b> extracts the right-hand sides of equations for variable.
+    It accepts equations separated by the word or, a solution list, or a solve
+    expression. Numeric solutions are returned as a sorted row vector; symbolic
+    solutions are returned as text cells.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Extract the roots of a quadratic equation.</example_item_description>
+      <example_item_data><![CDATA[values = exp4list("solve(x^2-x-2=0,x)", "x")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>graph_point_commands</keyword>
+  <title>Graph point and pixel commands</title>
+  <short_description>Draw and inspect points using window or screen coordinates.</short_description>
+  <syntax>
+    <syntax_item>PtOn x, y</syntax_item>
+    <syntax_item>PtOff x, y</syntax_item>
+    <syntax_item>PtChg x, y</syntax_item>
+    <syntax_item>ptTest(x, y)</syntax_item>
+    <syntax_item>PxlOn row, column</syntax_item>
+    <syntax_item>PxlOff row, column</syntax_item>
+    <syntax_item>PxlChg row, column</syntax_item>
+    <syntax_item>pxlTest(row, column)</syntax_item>
+  </syntax>
+  <description>
+    <p>The <b>Pt*</b> commands use graph-window coordinates. The <b>Pxl*</b>
+    commands use integer screen coordinates with rows 0 through 102 and
+    columns 0 through 238. Scalar coordinates and equally sized vectors are
+    accepted. On, Off, and Chg draw, erase, and invert pixels; Test returns
+    their current logical state and preserves vector orientation.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Draw and test two pixels.</example_item_description>
+      <example_item_data><![CDATA[PxlOn rows,columns
+pxlTest(rows,columns)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

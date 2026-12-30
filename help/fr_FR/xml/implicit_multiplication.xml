@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>multiplication implicite</keyword>
+  <title>Multiplication implicite</title>
+  <short_description>Multiplie des nombres, variables, fonctions, vecteurs et groupes adjacents.</short_description>
+  <syntax>
+    <syntax_item>nombre variable</syntax_item>
+    <syntax_item>nombre(expression)</syntax_item>
+    <syntax_item>(expression)nombre</syntax_item>
+    <syntax_item>[vecteur]variable</syntax_item>
+  </syntax>
+  <description>
+    <p>Le signe de multiplication peut etre omis lorsque les termes adjacents
+    ne sont pas ambigus. Les espaces sont facultatifs hors des vecteurs et
+    matrices. Un nom de plusieurs lettres reste une variable, un nom suivi de
+    parentheses reste un appel de fonction et un nom suivi de crochets reste
+    un index.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluer des expressions avec multiplication implicite.</example_item_description>
+      <example_item_data><![CDATA[2pi
+4 sin(pi/2)
+5(1+2)
+(1+2)5
+[1,2]a
+2(a)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

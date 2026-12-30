@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.String</keyword>
+  <title>calculator.String</title>
+  <short_description>Convert a program value to display text.</short_description>
+  <syntax>
+    <syntax_item>text = calculator.String(value)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.String</b> formats a value with the calculator display rules and
+    returns a scalar string. TI-BASIC string() calls and the append operator use
+    this representation.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Format a number for string concatenation.</example_item_description>
+      <example_item_data><![CDATA[text = "Answer " + calculator.String(42)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

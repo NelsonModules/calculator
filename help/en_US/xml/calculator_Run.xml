@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Run</keyword>
+  <title>calculator.Run</title>
+  <short_description>Execute an internal TI-BASIC subprogram.</short_description>
+  <syntax>
+    <syntax_item>result = calculator.Run(source, names, values)</syntax_item>
+    <syntax_item>result = calculator.Run(source, names, values, kind)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Run</b> executes source code for an internal Prgm or Func.
+    Parameter names and values are equally sized cell arrays. Parameters and
+    variables declared with Local remain isolated, while non-local variables
+    can update the program workspace. A Func must execute Return with a value.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate a function body.</example_item_description>
+      <example_item_data><![CDATA[result = calculator.Run('Return x^2', {'x'}, {4}, 'func')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

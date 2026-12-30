@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>when</keyword>
+  <title>when</title>
+  <short_description>Selectionner une valeur selon une condition.</short_description>
+  <syntax>
+    <syntax_item>resultat = when(condition, resultatVrai)</syntax_item>
+    <syntax_item>resultat = when(condition, resultatVrai, resultatFaux)</syntax_item>
+    <syntax_item>resultat = when(condition, resultatVrai, resultatFaux, resultatInconnu)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>when</b> evalue les expressions numeriques par morceaux. Une condition
+    non nulle selectionne resultatVrai, zero selectionne resultatFaux et NaN
+    selectionne resultatInconnu. Un resultat faux ou inconnu absent produit NaN.
+    Les resultats de tableau peuvent etre scalaires ou de meme taille que la condition.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluer une expression a deux morceaux.</example_item_description>
+      <example_item_data><![CDATA[y = when([-2 0 3] < 0, [2 0 -3], 5)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

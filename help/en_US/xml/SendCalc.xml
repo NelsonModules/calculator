@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>SendCalc</keyword>
+  <title>SendCalc</title>
+  <short_description>Place one value on the local calculator link port.</short_description>
+  <syntax>
+    <syntax_item>SendCalc(value)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>SendCalc</b> serializes one supported value to the local link port.
+    A later <b>GetCalc</b> call consumes that value. Numeric, logical, text,
+    cell, structure and function-handle values are supported.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Send a numeric vector.</example_item_description>
+      <example_item_data><![CDATA[SendCalc([1 2 3])]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

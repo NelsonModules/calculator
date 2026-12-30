@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Display</keyword>
+  <title>calculator.Display</title>
+  <short_description>Change l'ecran depuis un programme en cours.</short_description>
+  <syntax>
+    <syntax_item>calculator.Display(nomEcran)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Display</b> active Home, Graph ou Table. Les programmes
+    TI-BASIC l'utilisent avec DispHome, DispG et DispTbl.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Afficher l'application graphique.</example_item_description>
+      <example_item_data><![CDATA[calculator.Display("g")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

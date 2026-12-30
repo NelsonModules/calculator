@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.BaseLiteral</keyword>
+  <title>calculator.BaseLiteral</title>
+  <short_description>Decode a signed 32-bit binary or hexadecimal literal.</short_description>
+  <syntax>
+    <syntax_item>value = calculator.BaseLiteral(base, digits)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.BaseLiteral</b> decodes up to 32 binary digits or eight
+    hexadecimal digits. Values whose high bit is set are returned as negative
+    signed 32-bit integers. Home and TI-BASIC call this function automatically
+    for entries prefixed with <b>0b</b> or <b>0h</b>.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Decode the two supported literal forms.</example_item_description>
+      <example_item_data><![CDATA[calculator.BaseLiteral('bin', '1010')
+calculator.BaseLiteral('hex', 'FFFFFFFF')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

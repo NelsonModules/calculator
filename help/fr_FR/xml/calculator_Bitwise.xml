@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Bitwise</keyword>
+  <title>calculator.Bitwise</title>
+  <short_description>Evalue une operation bit a bit signee sur 32 bits.</short_description>
+  <syntax>
+    <syntax_item>valeur = calculator.Bitwise('not', entier)</syntax_item>
+    <syntax_item>valeur = calculator.Bitwise(operation, gauche, droite)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Bitwise</b> implemente le complement a un et les operations
+    ET, OU et OU exclusif. Les entrees et le resultat sont ramenes a des
+    entiers signes sur 32 bits. Home et TI-BASIC appellent automatiquement ce
+    runtime pour les operateurs textuels correspondants.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Comparer deux entiers hexadecimaux.</example_item_description>
+      <example_item_data><![CDATA[calculator.Bitwise('and', hex2dec('7AC36'), hex2dec('3D5F'))]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

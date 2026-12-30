@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Text</keyword>
+  <title>calculator.Text</title>
+  <short_description>Evalue les operations TI-BASIC de chaines, listes et bits.</short_description>
+  <syntax>
+    <syntax_item>resultat = calculator.Text(operation, valeur, ...)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Text</b> fournit le comportement utilise dans les programmes par
+    left(), right(), mid(), inString(), char(), ord(), rotate() et shift() dans
+    Home et les programmes. Une comparaison fournie seule a left() ou right()
+    est traitee par le moteur symbolique. Les
+    extractions acceptent les chaines scalaires et les vecteurs. Rotate et shift
+    acceptent les chaines, les vecteurs numeriques et les entiers signes sur
+    32 bits. Les elements indefinis ajoutes aux listes par shift sont representes
+    par NaN en interne et affiches sous la forme <b>undef</b>.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Extraire, tourner et rechercher du texte.</example_item_description>
+      <example_item_data><![CDATA[a = calculator.Text("left", "Hello", 2)
+b = calculator.Text("rotate", "abcd")
+p = calculator.Text("inString", "Hello there", "the")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

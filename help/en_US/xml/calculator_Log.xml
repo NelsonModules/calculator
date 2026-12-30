@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Log</keyword>
+  <title>calculator.Log</title>
+  <short_description>Evaluate natural and base-10 logarithms.</short_description>
+  <syntax>
+    <syntax_item>value = calculator.Log(operation, input)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Log</b> evaluates <b>ln</b> for the natural logarithm or
+    <b>log</b> for the base-10 logarithm. Lists are evaluated element by
+    element. A square matrix uses the matrix logarithm.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate both logarithm bases.</example_item_description>
+      <example_item_data><![CDATA[calculator.Log('ln', exp(1))
+calculator.Log('log', 100)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.ErrorNumber</keyword>
+  <title>calculator.ErrorNumber</title>
+  <short_description>Associe une exception a un numero d'erreur calculatrice.</short_description>
+  <syntax>
+    <syntax_item>numero = calculator.ErrorNumber(exception)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.ErrorNumber</b> classe l'identifiant et le message d'une
+    exception dans les numeros exposes par errornum au sein d'un bloc Try.</p>
+  </description>
+</xmldoc>

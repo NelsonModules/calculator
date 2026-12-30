@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Power</keyword>
+  <title>calculator.Power</title>
+  <short_description>Evaluate powers of e and 10.</short_description>
+  <syntax>
+    <syntax_item>value = calculator.Power(operation, input)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Power</b> raises <b>e</b> or <b>10</b> to the supplied input.
+    Lists are evaluated element by element. A square matrix uses the matrix
+    exponential.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate natural and decimal powers.</example_item_description>
+      <example_item_data><![CDATA[calculator.Power('e', 1)
+calculator.Power('ten', [0,1,2])]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

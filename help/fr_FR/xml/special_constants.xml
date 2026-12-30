@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>special_constants</keyword>
+  <title>Constantes speciales</title>
+  <short_description>Utilise la constante exponentielle, l'infini et une valeur indefinie.</short_description>
+  <syntax>
+    <syntax_item>true</syntax_item>
+    <syntax_item>false</syntax_item>
+    <syntax_item>e</syntax_item>
+    <syntax_item>i</syntax_item>
+    <syntax_item>infinity</syntax_item>
+    <syntax_item>undef</syntax_item>
+    <syntax_item>@n1 ... @n255</syntax_item>
+  </syntax>
+  <description>
+    <p><b>true</b> et <b>false</b> sont des constantes booleennes. <b>e</b> est
+    la constante exponentielle naturelle et <b>i</b> l'unite imaginaire.
+    <b>infinity</b> represente l'infini positif et <b>undef</b> une valeur
+    numerique indefinie.
+    Le symbole de l'infini peut aussi etre saisi depuis l'interface. Dans les
+    calculs exacts, <b>@n1</b> a <b>@n255</b> representent des entiers arbitraires
+    numerotes independamment.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evalue des expressions avec des constantes.</example_item_description>
+      <example_item_data><![CDATA[true and false
+2e
+i^2
+1/infinity
+undef + 1
+sin(pi*@n1)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

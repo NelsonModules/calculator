@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>program_sort_control</keyword>
+  <title>Tri et controle des boucles</title>
+  <short_description>Trier des vecteurs lies et controler les boucles.</short_description>
+  <syntax>
+    <syntax_item>SortA liste1 [, liste2 ...]</syntax_item>
+    <syntax_item>SortD liste1 [, liste2 ...]</syntax_item>
+    <syntax_item>RandSeed nombre</syntax_item>
+    <syntax_item>Exit</syntax_item>
+    <syntax_item>Cycle</syntax_item>
+  </syntax>
+  <description>
+    <p><b>SortA</b> et <b>SortD</b> trient le premier vecteur et appliquent
+    la meme permutation a chaque vecteur suivant. Tous les vecteurs doivent
+    avoir les memes dimensions. <b>RandSeed</b> rend les calculs aleatoires
+    reproductibles. Dans une boucle, <b>Exit</b> quitte la boucle et
+    <b>Cycle</b> commence l'iteration suivante.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Trier deux listes liees.</example_item_description>
+      <example_item_data><![CDATA[{2,1,4,3} -> cles
+{4,3,2,1} -> valeurs
+SortA cles,valeurs]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

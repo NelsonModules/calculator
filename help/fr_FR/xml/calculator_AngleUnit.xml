@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.AngleUnit</keyword>
+  <title>calculator.AngleUnit</title>
+  <short_description>Interprete un angle dans une unite source explicite.</short_description>
+  <syntax>
+    <syntax_item>resultat = calculator.AngleUnit(uniteSource, entree)</syntax_item>
+    <syntax_item>resultat = calculator.AngleUnit(uniteSource, entree, modeAngle)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.AngleUnit</b> convertit un angle fourni explicitement sous
+    forme DEG, RAD ou DMS vers le mode angulaire choisi. Une entree DMS est un
+    vecteur de trois valeurs contenant les degres, minutes et secondes. Home
+    et TI-BASIC proposent les formes deg(expression), rad(expression) et
+    dms(degres,minutes,secondes). Les suffixes numeriques degre et r en
+    exposant sont aussi reconnus. Une valeur en degres, minutes et secondes
+    peut etre saisie directement avec les symboles degre, prime et double-prime.
+    Les expressions symboliques DEG et RAD restent exactes.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Remplacer temporairement le mode angulaire.</example_item_description>
+      <example_item_data><![CDATA[sin(deg(60))
+sin(rad(pi/6))
+dms(45,22,14.3) 4DD]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

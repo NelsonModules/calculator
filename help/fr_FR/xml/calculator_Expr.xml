@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>calculator.Expr</keyword>
+  <title>calculator.Expr</title>
+  <short_description>Convertit un texte de programme en expression evaluee.</short_description>
+  <syntax>
+    <syntax_item>valeur = calculator.Expr(texte)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Expr</b> evalue un vecteur de caracteres ou une chaine scalaire
+    dans l'espace du programme. Les appels TI-BASIC expr() sont traduits vers
+    cette fonction.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Convertir le texte d'une expression numerique.</example_item_description>
+      <example_item_data><![CDATA[valeur = calculator.Expr('20+2')]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

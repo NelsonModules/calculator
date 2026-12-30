@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Indirect</keyword>
+  <title>calculator.Indirect</title>
+  <short_description>Read or write a variable selected by a text name.</short_description>
+  <syntax>
+    <syntax_item>value = calculator.Indirect('get', name)</syntax_item>
+    <syntax_item>value = calculator.Indirect('set', name, value)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Indirect</b> implements the calculator indirection operator.
+    In Home or a calculator program, <b>#name</b> uses the text stored in name
+    as a variable name. A parenthesized text expression can construct that name.
+    Indirect writes honor locked and archived variables.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Store and recall a dynamically named value.</example_item_description>
+      <example_item_data><![CDATA[name = "result"
+42 -> #name
+#name]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

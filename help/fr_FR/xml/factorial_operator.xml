@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>operateur factorielle</keyword>
+  <title>Operateur factorielle</title>
+  <short_description>Calcule des factorielles postfixees.</short_description>
+  <syntax>
+    <syntax_item>expression!</syntax_item>
+    <syntax_item>liste!</syntax_item>
+    <syntax_item>matrice!</syntax_item>
+  </syntax>
+  <description>
+    <p>L'operateur factorielle postfixe accepte les expressions entieres
+    positives ou nulles. Les listes et matrices sont evaluees element par
+    element. Le mode EXACT conserve les factorielles symboliques et les grands
+    entiers. Les valeurs numeriques negatives ou non entieres sont refusees.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluer des factorielles scalaires et tableaux.</example_item_description>
+      <example_item_data><![CDATA[5!
+{5,4,3}!
+[1,2;3,4]!
+100!]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

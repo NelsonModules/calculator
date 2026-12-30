@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>exp4list</keyword>
+  <title>exp4list</title>
+  <short_description>Extraire les solutions d'une expression.</short_description>
+  <syntax>
+    <syntax_item>valeurs = exp4list(expression, variable)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>exp4list</b> extrait les membres droits des equations associees a la
+    variable. La fonction accepte des equations separees par le mot or, une liste
+    de solutions ou une expression solve. Les solutions numeriques sont triees
+    dans un vecteur ligne et les solutions symboliques sont renvoyees comme textes.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Extraire les racines d'une equation quadratique.</example_item_description>
+      <example_item_data><![CDATA[valeurs = exp4list("solve(x^2-x-2=0,x)", "x")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

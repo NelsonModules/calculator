@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>complex_functions</keyword>
+  <title>Fonctions complexes</title>
+  <short_description>Examiner et transformer les valeurs complexes.</short_description>
+  <syntax>
+    <syntax_item>real(expression)</syntax_item>
+    <syntax_item>imag(expression)</syntax_item>
+    <syntax_item>conj(expression)</syntax_item>
+    <syntax_item>angle(expression)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>real</b> et <b>imag</b> renvoient les deux composantes d'une valeur
+    complexe. <b>conj</b> change le signe de sa composante imaginaire.
+    <b>angle</b> renvoie sa phase dans le mode angulaire selectionne. Le mode
+    exact conserve les expressions symboliques et les angles exacts connus.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Examiner des valeurs complexes.</example_item_description>
+      <example_item_data><![CDATA[real(3+4i)
+imag(3+4i)
+conj(3+4i)
+angle(1+i)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

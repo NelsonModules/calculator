@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>part</keyword>
+  <title>part</title>
+  <short_description>Inspect the top-level parts of a symbolic expression.</short_description>
+  <syntax>
+    <syntax_item>count = part(expression)</syntax_item>
+    <syntax_item>operator = part(expression, 0)</syntax_item>
+    <syntax_item>operand = part(expression, index)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>part</b> simplifies an expression and reports its number of top-level
+    operands. Index zero returns the top-level function or operator. A positive
+    one-based index returns the corresponding operand as a numeric value or
+    symbolic text. Home and TI-BASIC preserve unevaluated expression syntax.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Inspect a function expression.</example_item_description>
+      <example_item_data><![CDATA[count = part("cos(pi*x+3)")
+operator = part("cos(pi*x+3)", 0)
+argument = part("cos(pi*x+3)", 1)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

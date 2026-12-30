@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>Ti</keyword>
+  <title>Ti</title>
+  <short_description>Open a TI-92 inspired calculator application.</short_description>
+  <syntax>
+    <syntax_item>Ti()</syntax_item>
+    <syntax_item>fig = Ti('Visible', visibility)</syntax_item>
+    <syntax_item>fig = Ti('Position', position)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>Ti</b> opens a modern Nelson UI app inspired by the TI-92 form factor.
+    It provides a home expression screen, QWERTY and numeric keypads, symbolic
+    operations, exact and approximate result modes, automatic and manually
+    populated function tables, interactive
+    2D graphing, 3D surfaces, implicit and contour plots, statistics, an editable
+    Data/Matrix workspace, interval and multivariable solvers, polynomial, matrix
+    and analytic geometry tools, number-base and unit conversions, physical
+    constants, integer number theory, numeric calculus, probability and finance
+    tools, a TVM solver with payment frequency and beginning/end timing,
+    cash-flow NPV, IRR, payback analysis and CSV schedules,
+    a program runner, a text and script
+    editor, session persistence, a VAR-LINK manager, and a searchable command catalog.
+    Catalog entries can be inserted in Home or appended to the Program editor.
+    Symbolic operations use SymPy through Nelson&apos;s Python bridge.</p>
+    <p>MODE provides rectangular, cylindrical and spherical vector display,
+    real, rectangular and polar complex display, RAD/DEG/GRAD angles, and a
+    display precision from 3 through 12 digits. LCD contrast has ten persistent
+    levels. Press DIAM followed by the left or right cursor key, or use the
+    synchronized slider in System tools. Typed sin, cos, tan, asin, acos, and
+    atan expressions follow the selected angle mode for numeric, complex,
+    nested, and exact symbolic inputs. deg(expression), rad(expression),
+    dms(degrees,minutes,seconds), direct degree-minute-second literals, the
+    degree suffix, and the superscript-r suffix explicitly select an input unit
+    independently of MODE. A postfix
+    percent sign divides a numeric value, variable, grouped expression, list,
+    or matrix by 100 in Home and TI-BASIC.</p>
+    <p>Binary and hexadecimal integers use the <b>0b</b> and <b>0h</b>
+    prefixes. Base mode changes integer output to decimal, binary, or
+    hexadecimal while fractional results remain decimal. Bin and Hex integer
+    results use signed 32-bit arithmetic. The <b>4Bin</b>, <b>4Dec</b>, and
+    <b>4Hex</b> suffixes select the display base for one result.</p>
+    <p>The <b>not</b>, <b>and</b>, <b>or</b>, and <b>xor</b> operators perform
+    signed 32-bit bitwise operations. They accept decimal, binary, and
+    hexadecimal operands. rotate() and shift() provide 32-bit rotation and
+    arithmetic shifting.</p>
+    <p>A postfix exclamation mark computes factorials for nonnegative integer
+    expressions and every element of a list or matrix. EXACT mode preserves
+    symbolic factorials and arbitrary-size integer results.</p>
+    <p>The symbolic workspace includes direct calculus and algebra commands,
+    plus an extended menu for rational combination and cancellation,
+    numerator and denominator extraction, trigonometric transformations,
+    inequalities, complex decomposition and polynomial degree. Home and
+    TI-BASIC accept getNum, getDenom, comDenom, propFrac, tCollect, tExpand,
+    cFactor, cSolve, cZeros, nSolve, factor, expand, integrate, indexed sum
+    and product, finite seq, real solve and zeros, d, deSolve, limit, taylor,
+    arcLen, nDeriv, nInt, fMin and fMax with unquoted symbolic expressions. Direct
+    differentiation supports integer orders, including negative orders for
+    repeated integration. Real solving supports equations, inequalities,
+    periodic families and systems. Differential equations support first and
+    second order forms, initial values and two-point boundary conditions.</p>
+    <p>The calculator-style <b>|</b> operator applies temporary substitutions
+    and domain constraints. Multiple clauses can be joined with <b>and</b>.
+    Constraints do not change variables stored in the workspace and remain
+    available in AUTO and EXACT result modes.</p>
+    <p>The graph workspace includes a persistent Y= editor with named functions,
+    individual enable flags and per-function line styles. It synchronizes with
+    the quick semicolon-separated expression field and accepts scalar syntax
+    such as <b>x^2</b> when plotting sampled vectors. The graph window provides
+    trace, zoom, reset, function selection, value, derivative, adaptive integral,
+    refined zero and extrema, inflection, intersection and tangent-overlay tools.
+    Persistent format controls select grid visibility, axis visibility and equal
+    unit scaling for function, advanced, table and 3D plots.
+    Named graph databases preserve the complete graph environment and can be
+    stored or recalled from Y=, filtered in VAR-LINK, or controlled from Home
+    with <b>StoGDB(name)</b> and <b>RclGDB(name)</b>.
+    The Graph Drawing application adds editable lines, circles, horizontal and
+    vertical lines, points, text, functions, inverses, tangents, point-slope
+    lines, parametric and polar curves, shaded regions, and pixel primitives.
+    Drawings have independent color, line style and Draw/Erase/Invert modes and
+    are preserved in both session files and graph databases. Home accepts
+    <b>Line</b>, <b>Circle</b>, <b>LineHorz</b>, <b>LineVert</b>,
+    <b>LineTan</b>, <b>DrawSlp</b>, <b>DrawFunc</b>, <b>DrawInv</b>,
+    <b>DrawParm</b>, <b>DrawPol</b>, <b>Shade</b>, the <b>Pt*</b> point
+    commands and the <b>Pxl*</b> pixel commands. Pixel rows range from 0 to
+    102 and columns from 0 to 238; the logical pixels scale with the viewer.
+    Home also accepts <b>FnOn</b>, <b>FnOff</b>, <b>Style</b>,
+    <b>Trace</b>, <b>DispG</b>, <b>DrwCtour</b> and the <b>Zoom*</b>
+    window commands. ZoomBox selects two corners directly in the graph viewer;
+    Escape or N cancels the selection. ZoomSto memory is session-persistent. Function styles
+    include Line, Dot, Square, Thick, Animate, Path, Above and Below.
+    Graph system variables such as <b>xmin</b>, <b>xmax</b>, <b>ymin</b>,
+    <b>ymax</b>, scales, pixel deltas, zoom factors and parametric, polar, 3D
+    or sequence ranges are synchronized with Home and saved in sessions and
+    graph databases. Assign with <b>value -&gt; xmin</b> or <b>xmin=value</b>.
+    <b>BldData</b> creates sysData or a named data variable from the samples
+    used by the latest function, statistical, parametric, polar, sequence, ODE,
+    contour or 3D graph.
+    <b>setGraph</b> configures coordinates, graph order, grid, axes, labels,
+    leading cursor and five 3D rendering styles.
+    The Two Graph workspace displays two independently bounded function views.
+    Either graph can be selected, plotted, copied, swapped or transferred to
+    and from the persistent Y= editor.
+    The Graph Pictures application captures the current graph in a workspace
+    variable, optionally crops a pixel rectangle, previews stored pictures and
+    recalls them at a selected row and column with OR, Replace, AND or XOR
+    composition. Clicking the preview recalls the selected picture with the
+    current mode and position. Home accepts <b>StoPic(name,row,column,width,height)</b>,
+    <b>RclPic(name,row,column)</b>, <b>RplcPic(name,row,column)</b>,
+    <b>AndPic(name,row,column)</b> and <b>XorPic(name,row,column)</b>.
+    <b>NewPic(matrix,name,maxRow,maxCol)</b> creates a picture from pixel
+    coordinates. <b>CyclePic("pic",3,.5,4,-1)</b> animates pic1 through pic3
+    with an optional delay, repetition count, and forward or ping-pong direction;
+    the Cycle button becomes Stop during playback. Graph pictures are identified
+    in VAR-LINK and preserved when the workspace is saved in a calculator session.
+    MODE stores a global graph mode. The Y= and GRAPH keys route to Function,
+    Parametric, Polar, Sequence, Differential Equation or 3D tools according to
+    that selection, which is also preserved in session files.
+    The TI-BASIC subset supports
+    assignments, indexed lists, displays, named inputs, single-instruction and
+    structured conditions, Lbl/Goto branches, validated loops, structured error
+    handling, return values, expression functions, and internal Prgm/Func
+    subprograms with parameter and Local-variable scope. Program I/O supports
+    ClrIO, Disp, Text, positioned Output, numeric and text inputs, Prompt,
+    Request, PopUp, Dialog Title and DropDown controls, and getKey polling.
+    Toolbar blocks branch to selected labels. Custom blocks redefine the
+    persistent F1-F8 menu, while CustmOn and CustmOff control its visibility.
+    Home and program expressions also support expr(), string(), format(), left(),
+    right(), mid(), inString(), char(), ord(), rotate(), shift(), and string
+    append. left() and right() extract comparison sides when given an equation
+    or inequality. The <b>#</b> operator reads or writes a variable whose name
+    is provided by a text variable or a parenthesized text expression.
+    approx() and exact() override result conversion, and
+    simult() solves linear systems. eigVl() and eigVc() return eigensystems;
+    LU and QR instructions store named factorization matrices. Quoted text is
+    preserved while expressions are translated. P4Rx() and P4Ry() convert a
+    polar radius and angle to rectangular coordinates; R4Pr() and R4Pq()
+    convert rectangular coordinates to polar radius and angle. These commands
+    follow the selected RAD, DEG, or GRAD mode. End an entry with <b>4DD</b>,
+    <b>4DMS</b>, <b>4Polar</b>, <b>4Rect</b>, <b>4Cylind</b>, or
+    <b>4Sphere</b> to request the corresponding display form. Vector display
+    instructions do not change ans.
+    DispHome, DispG and DispTbl switch the visible workspace. Try
+    handlers expose errornum and support ClrErr and PassErr.
+    List and matrix expressions include row-major conversion, augmentation,
+    dimensions, norms, row operations, echelon forms, vector products,
+    polynomial evaluation, submatrices, and ranged sum or product operations.
+    Numeric expressions include signed integer quotient and remainder, integer
+    and fractional parts, counting operations, twelve-significant-digit
+    rounding, bounded random integers, normal samples, matrices with entries
+    from -9 through 9, and random polynomial text.
+    It also provides list and matrix creation, fill, sorting, dimensions,
+    cumulative transforms and finite differences. The
+    Home evaluator supports <b>ans()</b> and <b>entry()</b> with literal
+    indices from 1 through 99. Index 1 recalls the most recent successful
+    result or evaluated entry. ClrHome and the Home clear button reset both
+    histories, and calculator sessions preserve answer values and entries.
+    The
+    <b>History &gt; Text</b> command exports Home entries to the Text Editor in
+    Home mode. Running that document replays each non-comment line through the
+    calculator command dispatcher, preserves the pending input, and stops at
+    the first failed command. The
+    statistics editor includes ten regression models with fitted curves and
+    residual diagnostics. LinReg, QuadReg, CubicReg, QuartReg, LnReg,
+    PowerReg, ExpReg, MedMed, SinReg, and Logistic are also available from Home and programs;
+    they update regCoef, regeq, corr, r2, residual and descriptive statistics
+    variables. Statistics also include descriptive summaries, integer frequencies,
+    category masks, 13 inference analyses including z, proportion and
+    chi-square procedures, and 17
+    plottable and sampleable probability distributions. Generated samples are
+    transferred to Data/Matrix. Tables follow the global graph mode and expose
+    dynamic columns for multiple functions, parametric and polar curves,
+    sequences, differential-equation states and sampled 3D surfaces. Function
+    tables also support generated ranges or individual values. Home accepts
+    <b>Table</b>, <b>DispTbl</b>, <b>ClrTable</b> and <b>setTable</b>.
+    The synchronized <b>tblStart</b>, <b>@tbl</b>, <b>deltaTbl</b> and
+    <b>tblInput</b> variables control automatic and Ask tables. Graph-to-Table
+    sampling and both table settings are preserved in sessions and graph
+    databases. Amortization schedules can be exported as CSV data. Home accepts calculator-style
+    function definitions such as <b>x^2 + 1 -&gt; f(x)</b>, and saved sessions
+    preserve those functions.</p>
+    <p>The Custom Menu workspace defines a title and multiple insertable items
+    for each F1 through F8 key. The menu can be enabled from the editor or with
+    <b>CustmOn</b>, disabled with <b>CustmOff</b>, restored to its defaults, and
+    is preserved in session files. <b>ClrHome</b> clears Home, while
+    <b>NewProb</b> clears unprotected single-letter variables, active graphs,
+    table data and temporary output without resetting the complete workspace.</p>
+    <p>Differential-equation graphs support an adaptive solver, Euler and
+    fixed-step RK4. Scalar equations can include a direction field, while
+    vector initial values enable first-order systems.</p>
+    <p>The Lists application provides sorting, cumulative transforms,
+    differences, moving statistics, ranks, normalization, set operations,
+    vector products, correlation, interpolation, expression mapping and
+    filtering. Results can be plotted or transferred to Data/Matrix.</p>
+    <p>The Vector / Complex application provides norms, projections, rejection,
+    products, planar and axis-angle rotations, coordinate-system conversion,
+    complex decomposition, polar forms and complex roots. Results can be sent
+    to Home or Data/Matrix.</p>
+    <p>The Matrix workspace provides 40 operations including linear and least-
+    squares solves, row reduction, eigenvalue, LU, QR, singular-value, Schur and
+    Hessenberg decompositions, matrix exponential, logarithm and square root,
+    null and column spaces, conditioning, symmetry and definiteness diagnostics,
+    concatenation, spectral plots and transfer to Home or Data.</p>
+    <p>The Numeric Calculus workspace provides 30 operations including derivatives
+    through order 8, integrals and aggregate metrics, one- and two-sided limits,
+    refined roots, stationary and inflection points, arc length, surfaces and
+    volumes of revolution, Taylor and Fourier coefficients, Newton iterations,
+    sampled function, derivative and cumulative-integral tables, plots and Data
+    transfer.</p>
+    <p>The Solver workspace provides 24 operations for roots, brackets,
+    iteration tables, residual checks, multiplicity, extrema, intersections,
+    polynomial roots, native multivariable Newton solving, system residuals,
+    Jacobians and conditioning. Exact equations, systems and inequalities use
+    the optional symbolic bridge. Numeric results can be plotted or transferred
+    to Home and Data.</p>
+    <p>The Polynomial workspace provides arithmetic, quotient and remainder,
+    composition, roots, extrema, fitting, interpolation, companion matrices,
+    characteristic polynomials, integration and variable transformations.</p>
+    <p>The Geometry workspace stores reusable construction objects including
+    points, segments, lines, rays, vectors, circles, midpoints, perpendicular
+    bisectors, translations, reflections, rotations and ellipses. The complete
+    construction can be plotted and is preserved in session files.</p>
+    <p>Unit conversion provides more than 175 categorized units spanning
+    mechanical, electrical, thermal, fluid, magnetic, scientific and data
+    quantities. The selected category and unit pair are preserved in sessions.</p>
+    <p>The conics workspace analyzes a general quadratic equation. It classifies
+    real, imaginary and degenerate conics and computes centers or vertices,
+    principal axes, eccentricity, foci, directrices, asymptotes, tangents and
+    sampled points. Results can be plotted or transferred to Data.</p>
+    <p>The sequences workspace accepts explicit formulas and recurrences. It
+    computes differences, ratios, partial sums and products, running statistics,
+    monotonicity and convergence estimates, Aitken acceleration, infinite-series
+    estimates, arithmetic, geometric, polynomial and recurrence models, target
+    searches and plots. Numeric results can be transferred to Data.</p>
+    <p>The Transforms workspace provides DFT and inverse DFT, magnitude, phase,
+    power, one-sided and windowed spectra, convolution, cross-correlation,
+    autocorrelation, circular operations, moving averages, RMS envelopes,
+    cumulative energy and spectral diagnostics. Symbolic Laplace and Fourier
+    transforms are also available through the optional symbolic bridge.</p>
+    <p>The Differential Equations workspace solves scalar and vector initial-value
+    problems with adaptive, Euler and RK4 methods. It provides interpolated and
+    final states, extrema, time integrals and averages, crossings, phase portraits,
+    equilibrium and stability analysis, numerical Jacobians, linearized
+    eigenvalues, solver comparisons, direction fields and energy-drift diagnostics.</p>
+    <p>The Memory workspace separates emulated RAM and archive storage, includes
+    Home history usage, and groups workspace bytes by calculator variable type.
+    It lists the largest variables and their location, refreshes from the live
+    workspace, opens VAR-LINK for individual management, and exposes the same
+    protected-variable-aware Clean Up operation as NewProb.</p>
+    <p>VAR-LINK inventories workspace values with their type, dimensions and memory
+    use. Values can be filtered by virtual folder or type, recalled, copied,
+    renamed, moved and deleted. Lock and archive flags protect values from
+    destructive operations, and their metadata is preserved in session files.
+    Home accepts <b>getFold</b>, <b>setFold</b>, <b>NewFold</b>,
+    <b>DelFold</b>, <b>MoveVar</b>, <b>CopyVar</b>, <b>Rename</b>,
+    <b>DelVar</b>, <b>getType</b>, <b>Lock</b>, <b>Unlock</b>,
+    <b>Archive</b> and <b>Unarchiv</b>. The current folder is persistent,
+    MoveVar creates its destination, and archived variables are locked
+    automatically.</p>
+    <p>The Link workspace transfers selected variables through portable
+    <b>.nlnk</b> packages. Select All and Clear manage the transfer set;
+    Receive supports overwrite, skip and automatic rename conflict policies.
+    Folder placement and lock/archive state can be preserved. Backup All stores
+    the complete calculator session and Restore Backup reapplies it. Home accepts
+    <b>SendCalc(variable)</b>, <b>SendChat(variable)</b> and
+    <b>GetCalc(target)</b> to exchange one variable through the local link port.</p>
+    <p>Home also accepts <b>getConfg</b>, <b>getMode</b>, <b>setMode</b>,
+    <b>getUnits</b>, <b>setUnits</b> and <b>switch</b>. Mode commands inspect or
+    update graph, display-digit, angle, exponential, complex, vector, pretty
+    print, split-screen, result and number-base settings. <b>getMode("ALL")</b>
+    returns a reusable mode list, and setMode returns the previous setting.
+    Unit commands support SI, ENG/US and category-specific custom defaults.
+    These settings are preserved in session files.</p>
+    <p>The calculator LCD alternates between Home and Applications states. Home
+    keeps the six most recent input and result lines visible. APPS reveals the
+    launcher, and selecting an application restores the Home history display.</p>
+    <p>Application workspaces have short, high-contrast tab labels. The tab bar
+    remains navigable with scroll arrows in compact windows, and each label
+    follows its workspace into a split-screen pane.</p>
+    <p>Portable table, tab and timer property forms allow the application to be
+    created, resized and closed by compatible uifigure runtimes. The title-bar
+    close button performs best-effort timer, plot-window and temporary-file
+    cleanup before deleting the main window. <b>DeleteFcn</b> provides the same
+    cleanup path for direct deletion where supported by the runtime. Tab
+    contrast follows the native strip palette.</p>
+    <p>MODE configures a persistent split screen in left-right or top-bottom
+    orientation with 1:1, 1:2 or 2:1 proportions. Each pane hosts a live
+    application workspace, the highlighted border identifies the active pane,
+    and opening another application replaces only that pane. Tab switches the
+    active pane. Repeated Home selection activates Home and then returns to a
+    full-sized Home screen.</p>
+    <p>The window starts with the calculator&apos;s 3:2 proportions and remains
+    constrained to the available screen. Interactive resizing locks the outer
+    window to that ratio, keeps its background painted, and coalesces repeated
+    resize events before refreshing the control layout. A lightweight geometry
+    monitor recovers native size changes when a resize callback is missed. The
+    normal view starts at 1020 by 680 pixels
+    and is capped at 1050 by 700 pixels.
+    Left-right and top-bottom split modes extend only along their working axis,
+    up to 1420 by 700 and 1050 by 1040 pixels respectively, and every mode is
+    reduced further on smaller screens. A maximize request restores the bounded
+    normal window so fixed-ratio controls cannot remain in one corner of an
+    oversized client area. Plot viewers resize immediately and
+    rerender at their final pixel dimensions. On Windows, effective system DPI
+    compensation is limited to the root canvas. Descendant controls and fonts
+    retain logical window coordinates, preventing duplicate DPI scaling in a
+    compact window.</p>
+    <p>Every interactive callback is protected by a common error boundary.
+    An unexpected failure is reported in Home with ERROR status while the
+    calculator remains usable. Native machine-code execution, installable
+    device applications and inline unit expressions are deliberately
+    unavailable; requesting them produces an explicit diagnostic. Unit
+    conversions remain available from the Unit Conversion workspace, and
+    temperature conversions remain available through <b>tmpCnv</b>.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Open the app.</example_item_description>
+      <example_item_data><![CDATA[Ti()]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_description>Create the app hidden for tests.</example_item_description>
+      <example_item_data><![CDATA[fig = Ti('Visible', 'off');
+close(fig)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

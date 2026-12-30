@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>graph_point_commands</keyword>
+  <title>Commandes de points et de pixels</title>
+  <short_description>Dessiner et inspecter des points avec les coordonnees de fenetre ou d'ecran.</short_description>
+  <syntax>
+    <syntax_item>PtOn x, y</syntax_item>
+    <syntax_item>PtOff x, y</syntax_item>
+    <syntax_item>PtChg x, y</syntax_item>
+    <syntax_item>ptTest(x, y)</syntax_item>
+    <syntax_item>PxlOn ligne, colonne</syntax_item>
+    <syntax_item>PxlOff ligne, colonne</syntax_item>
+    <syntax_item>PxlChg ligne, colonne</syntax_item>
+    <syntax_item>pxlTest(ligne, colonne)</syntax_item>
+  </syntax>
+  <description>
+    <p>Les commandes <b>Pt*</b> utilisent les coordonnees de la fenetre du
+    graphe. Les commandes <b>Pxl*</b> utilisent des coordonnees entieres avec
+    les lignes 0 a 102 et les colonnes 0 a 238. Les scalaires et les vecteurs
+    de memes dimensions sont acceptes. On, Off et Chg dessinent, effacent et
+    inversent les pixels; Test renvoie leur etat logique en preservant
+    l'orientation du vecteur.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Dessiner et tester deux pixels.</example_item_description>
+      <example_item_data><![CDATA[PxlOn lignes,colonnes
+pxlTest(lignes,colonnes)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>fr_FR</language>
+  <keyword>operateurs bit a bit</keyword>
+  <title>Operateurs bit a bit</title>
+  <short_description>Compare et complemente des entiers signes sur 32 bits.</short_description>
+  <syntax>
+    <syntax_item>not entier</syntax_item>
+    <syntax_item>entier and entier</syntax_item>
+    <syntax_item>entier or entier</syntax_item>
+    <syntax_item>entier xor entier</syntax_item>
+  </syntax>
+  <description>
+    <p>Les operateurs textuels travaillent bit par bit sur des entiers signes
+    sur 32 bits. <b>not</b> est prioritaire, suivi de <b>and</b>, puis de
+    <b>or</b> et <b>xor</b>. Les parentheses modifient cet ordre. Les operandes
+    entiers binaires, hexadecimaux et decimaux peuvent etre melanges.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Utiliser le complement et les comparaisons de bits.</example_item_description>
+      <example_item_data><![CDATA[not 0
+0h7AC36 and 0h3D5F
+1 or 2 and 3
+(1 or 2) and 1]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

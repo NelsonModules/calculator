@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>when</keyword>
+  <title>when</title>
+  <short_description>Select a value from a condition.</short_description>
+  <syntax>
+    <syntax_item>result = when(condition, trueResult)</syntax_item>
+    <syntax_item>result = when(condition, trueResult, falseResult)</syntax_item>
+    <syntax_item>result = when(condition, trueResult, falseResult, unknownResult)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>when</b> evaluates piecewise numeric expressions. A nonzero condition
+    selects trueResult, zero selects falseResult, and NaN selects unknownResult.
+    Missing false or unknown results produce NaN. Array results can be scalar or
+    match the condition size.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Evaluate a two-piece expression.</example_item_description>
+      <example_item_data><![CDATA[y = when([-2 0 3] < 0, [2 0 -3], 5)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

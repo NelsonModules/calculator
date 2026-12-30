@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Display</keyword>
+  <title>calculator.Display</title>
+  <short_description>Switch the calculator screen from a running program.</short_description>
+  <syntax>
+    <syntax_item>calculator.Display(screenName)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Display</b> switches the active app to Home, Graph, or Table.
+    TI-BASIC programs call it through DispHome, DispG, and DispTbl.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Show the graph application.</example_item_description>
+      <example_item_data><![CDATA[calculator.Display("g")]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

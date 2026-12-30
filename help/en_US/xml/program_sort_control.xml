@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>program_sort_control</keyword>
+  <title>Program sorting and loop control</title>
+  <short_description>Sort related vectors and control calculator program loops.</short_description>
+  <syntax>
+    <syntax_item>SortA list1 [, list2 ...]</syntax_item>
+    <syntax_item>SortD list1 [, list2 ...]</syntax_item>
+    <syntax_item>RandSeed number</syntax_item>
+    <syntax_item>Exit</syntax_item>
+    <syntax_item>Cycle</syntax_item>
+  </syntax>
+  <description>
+    <p><b>SortA</b> and <b>SortD</b> sort the first vector and apply the same
+    permutation to every following vector. All vectors must have equal
+    dimensions. <b>RandSeed</b> makes random calculations reproducible.
+    Inside a loop, <b>Exit</b> leaves that loop and <b>Cycle</b> starts its
+    next iteration.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Sort two related lists.</example_item_description>
+      <example_item_data><![CDATA[{2,1,4,3} -> keys
+{4,3,2,1} -> values
+SortA keys,values]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>

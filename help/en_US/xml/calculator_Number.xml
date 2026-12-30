@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmldoc>
+  <language>en_US</language>
+  <keyword>calculator.Number</keyword>
+  <title>calculator.Number</title>
+  <short_description>Evaluate TI-BASIC numeric and random operations.</short_description>
+  <syntax>
+    <syntax_item>result = calculator.Number(operation, ...)</syntax_item>
+  </syntax>
+  <description>
+    <p><b>calculator.Number</b> is the program runtime for int(), iPart(), fPart(),
+    intDiv(), remain(), round(), nCr(), nPr(), rand(), randNorm(), and randPoly().
+    It provides signed quotient and remainder rules, twelve-significant-digit
+    default rounding, scalar expansion for counting operations, bounded random
+    integers, normal samples, and random polynomial text.</p>
+  </description>
+  <examples>
+    <example_item>
+      <example_item_description>Compute signed integer operations.</example_item_description>
+      <example_item_data><![CDATA[q = calculator.Number("intdiv", -7, 2)
+r = calculator.Number("remain", -7, 3)]]></example_item_data>
+    </example_item>
+  </examples>
+</xmldoc>
