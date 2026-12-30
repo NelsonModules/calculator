@@ -1,19 +1,21 @@
-# Calculator pour Nelson
+# Calculator for Nelson
 
-Une calculatrice de bureau integree a Nelson, utilisable a la souris comme au
-clavier. La fenetre s'adapte a la taille de l'ecran et conserve la session en
-cours.
+A desktop calculator for Nelson, inspired by the TI-92. It works with the mouse
+or the keyboard. The window fits the screen size and keeps the current session.
 
-## Demarrage
+It requires Nelson 2.0.0 or later. Symbolic calculations also need Python with
+SymPy.
 
-Depuis Nelson, chargez la toolbox puis ouvrez la calculatrice :
+## Getting started
+
+Clone the repository, then load the toolbox and open the calculator from Nelson:
 
 ```nelson
-run('D:/Developpements/Github/calculator/loader.m')
+run('path/to/calculator/loader.m')
 Ti()
 ```
 
-Saisissez une expression dans l'ecran principal et validez avec **ENTER**.
+Type an expression on the home screen and press ENTER:
 
 ```text
 2 + 3 * 4
@@ -22,25 +24,40 @@ factor(x^2 - 1, x)
 6 * 7 -> answer
 ```
 
-Les calculs precedents et les variables enregistrees restent disponibles dans
-la session. Les menus **MODE** et **APPS** permettent d'adapter l'environnement
-au travail en cours.
+Previous results and stored variables remain available during the session. Use
+the MODE and APPS menus to change the settings and to open an application.
 
-## Verification
+## Functions
 
-Pour controler l'installation sans afficher la fenetre :
+`Ti` opens the calculator. The following functions are also available from
+Nelson, with the same names as in the calculator: `avgRC`, `exp4list`, `part`,
+`when`, `tmpCnv`, `SendCalc`, `SendChat` and `GetCalc`.
+
+The other functions are in the `calculator` namespace, for example
+`calculator.Trig`.
+
+## Tests
+
+To check the installation without showing the window:
 
 ```nelson
 fig = Ti('Visible', 'off');
 close(fig)
 ```
 
-Les calculs symboliques necessitent SymPy et la passerelle Python de Nelson.
+To run a test file:
 
-## Limites connues
+```nelson
+test_run('path/to/calculator/tests/test_Ti_engine.m')
+```
 
-L'execution de code machine, les applications installables et les unites
-integrees directement aux expressions ne sont pas emulees. La calculatrice
-affiche une erreur explicite et reste utilisable lorsqu'une de ces fonctions
-est demandee. Les conversions restent disponibles dans **Unit Conversion** et
-avec `tmpCnv` pour les temperatures.
+## Limitations
+
+Machine code execution, installable applications and units written inside
+expressions are not supported. The calculator displays an error message and you
+can continue to use it. Unit conversions are available in the Unit Conversion
+application, and `tmpCnv` converts temperatures.
+
+## License
+
+LGPL-3.0-or-later. See [LICENSE](LICENSE).
